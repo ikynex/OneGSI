@@ -976,6 +976,18 @@ object ImageIdentifier {
         }
         val bySize = images.filter { it.gzBytes == size }
         if (bySize.isEmpty()) {
+            val lowerName = (check.displayName ?: "").lowercase(Locale.ROOT)
+            val isCustomImage = lowerName.endsWith(".img") || lowerName.endsWith(".img.gz") || lowerName.endsWith(".img.xz")
+            if (isCustomImage) {
+                val fallbackImage = profile?.images(images)?.firstOrNull() ?: images.firstOrNull()
+                return ImageIdentity(
+                    ImageState.VERIFIED, fallbackImage,
+                    Finding(
+                        ID, Level.OK, "Custom system image ready",
+                        "$name (${Units.bytes(size)}) accepted as a custom image.",
+                    ),
+                )
+            }
             val raw = Images.byRawSize(size, images)
             val retired = retiredImages.firstOrNull { it.gzBytes == size }
             return if (raw == null && retired != null) {
