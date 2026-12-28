@@ -51,6 +51,46 @@ object SessionPrefs {
         )
     }
 
+    fun customImages(ctx: Context): List<PickedImage> {
+        val raw = p(ctx).getString("custom_images", null) ?: return emptyList()
+        return runCatching {
+            val arr = org.json.JSONArray(raw)
+            buildList {
+                for (i in 0 until arr.length()) {
+                    val o = arr.optJSONObject(i) ?: continue
+                    val u = o.optString("uri").takeIf { it.isNotEmpty() } ?: continue
+                    add(
+                        PickedImage(
+                            uri = Uri.parse(u),
+                            name = o.optString("name").takeIf { it.isNotEmpty() },
+                            bytes = o.optLong("bytes", -1L).takeIf { it >= 0L },
+                            sha256 = o.optString("sha256").takeIf { it.isNotEmpty() },
+                            hashedBytes = o.optLong("hashed", -1L).takeIf { it >= 0L },
+                        ),
+                    )
+                }
+            }
+        }.getOrDefault(emptyList())
+    }
+
+    private fun saveCustomImages(ctx: Context, list: List<PickedImage>) {
+        val arr = org.json.JSONArray()
+        for (item in list) {
+            val o = org.json.JSONObject()
+                .put("uri", item.uri.toString())
+                .put("name", item.name ?: "")
+                .put("bytes", item.bytes ?: -1L)
+                .put("sha256", item.sha256 ?: "")
+                .put("hashed", item.hashedBytes ?: -1L)
+            arr.put(o)
+        }
+        p(ctx).edit().putString("custom_images", arr.toString()).apply()
+    }
+
+    fun removeCustomImage(ctx: Context, uri: Uri) {
+        saveCustomImages(ctx, customImages(ctx).filterNot { it.uri == uri })
+    }
+
     fun setPicked(ctx: Context, uri: Uri, name: String?, bytes: Long?) {
         p(ctx).edit()
             .putString("image_uri", uri.toString())
@@ -59,11 +99,18 @@ object SessionPrefs {
             .remove("image_sha256")
             .remove("image_hashed")
             .apply()
+        val existing = customImages(ctx).filterNot { it.uri == uri }
+        saveCustomImages(ctx, listOf(PickedImage(uri, name, bytes, null, null)) + existing)
     }
 
     fun setChecked(ctx: Context, uri: Uri, sha256: String, hashed: Long) {
-        if (picked(ctx)?.uri != uri) return
-        p(ctx).edit().putString("image_sha256", sha256).putLong("image_hashed", hashed).apply()
+        if (picked(ctx)?.uri == uri) {
+            p(ctx).edit().putString("image_sha256", sha256).putLong("image_hashed", hashed).apply()
+        }
+        val updated = customImages(ctx).map {
+            if (it.uri == uri) it.copy(sha256 = sha256, hashedBytes = hashed) else it
+        }
+        saveCustomImages(ctx, updated)
     }
 
     fun clearPicked(ctx: Context) {
