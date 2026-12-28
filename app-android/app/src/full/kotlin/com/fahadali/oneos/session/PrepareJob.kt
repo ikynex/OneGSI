@@ -796,12 +796,25 @@ object PrepareJob : BackgroundJob<PrepareJob.State>(State(), "oneos-prepare") {
                         return if (read(b, 0, 1) < 0) -1 else b[0].toInt() and 0xff
                     }
                 }
-                val gz = GZIPInputStream(counting, 1 shl 16)
+                val pb = java.io.PushbackInputStream(counting, 6)
+                val magic = ByteArray(6)
+                val got = pb.read(magic)
+                if (got > 0) pb.unread(magic, 0, got)
+                val isGz = got >= 2 && magic[0] == 0x1f.toByte() && magic[1] == 0x8b.toByte()
+                val isXz = got >= 6 &&
+                    magic[0] == 0xfd.toByte() && magic[1] == 0x37.toByte() &&
+                    magic[2] == 0x7a.toByte() && magic[3] == 0x58.toByte() &&
+                    magic[4] == 0x5a.toByte() && magic[5] == 0x00.toByte()
+                val decoded: java.io.InputStream = when {
+                    isGz -> GZIPInputStream(pb, 1 shl 16)
+                    isXz -> org.tukaani.xz.XZInputStream(pb)
+                    else -> pb
+                }
                 val buf = ByteArray(1 shl 18)
                 val head = ByteArray(2)
                 while (true) {
                     if (cancelled) throw IOException("stopped")
-                    val n = gz.read(buf)
+                    val n = decoded.read(buf)
                     if (n < 0) break
                     // ext4 superblock magic 0xEF53, little endian at byte 1080.
                     for (k in 0 until n) {

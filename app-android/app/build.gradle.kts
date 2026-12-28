@@ -915,6 +915,7 @@ configurations.configureEach {
 }
 
 dependencies {
+    implementation("org.tukaani:xz:1.10")
     implementation(project(":core:model"))
     implementation(project(":core:device"))
     implementation(project(":core:root"))
