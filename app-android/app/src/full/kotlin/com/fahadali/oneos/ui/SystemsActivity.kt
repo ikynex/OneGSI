@@ -583,7 +583,7 @@ class SystemsFragment : Fragment() {
         val helloUi = Images.HELLOUI17
         // OxygenOS 16 (Android 16, 0.4.67) only where the phone can take it (One UI 8), and first there.
         val customEntries = customList.map { item ->
-            CatalogEntry(item.name ?: "Custom Image", null, R.drawable.os_android18, true, custom = item)
+            CatalogEntry(item.name ?: "Custom Image", null, R.drawable.os_custom_bg, true, custom = item)
         }
         val entries = customEntries + listOfNotNull(
             // HyperOS 4 Global (0.5.27, tested on the Galaxy A36) first, with its own artwork, on the phones that offer it.
