@@ -537,11 +537,12 @@ class SystemsFragment : Fragment() {
         val check = StageCheck.state
         val prep = PrepareJob.state
         val picked = SessionPrefs.picked(ctx)
+        val customList = SessionPrefs.customImages(ctx)
         val jobsBusy = prep.busy || LaunchJob.state.busy || LogJob.state.busy || OldStagesJob.state.busy || com.fahadali.oneos.session.RemoveJob.state.busy
         // PrepareJob reports every few MB: redraw only when something on the cards changes.
         val key = listOf(
             p?.id, profileRead, check.busy, check.result?.at, prep.phase, prep.image?.id,
-            picked?.uri, picked?.sha256, jobsBusy, resources.configuration.screenWidthDp,
+            picked?.uri, picked?.sha256, customList.map { it.uri to it.sha256 }, jobsBusy, resources.configuration.screenWidthDp,
         )
         if (key == lastKey && root.findViewById<androidx.recyclerview.widget.RecyclerView>(R.id.systems_carousel).adapter != null) return
         lastKey = key
@@ -581,7 +582,10 @@ class SystemsFragment : Fragment() {
         val pixelOs = image(com.fahadali.oneos.core.model.SystemFamily.PIXELOS, Images.PIXELOS_ONYX)
         val helloUi = Images.HELLOUI17
         // OxygenOS 16 (Android 16, 0.4.67) only where the phone can take it (One UI 8), and first there.
-        val entries = listOfNotNull(
+        val customEntries = customList.map { item ->
+            CatalogEntry(item.name ?: "Custom Image", null, R.drawable.os_android18, true, custom = item)
+        }
+        val entries = customEntries + listOfNotNull(
             // HyperOS 4 Global (0.5.27, tested on the Galaxy A36) first, with its own artwork, on the phones that offer it.
             CatalogEntry(hyperGlobal.shortName, hyperGlobal, R.drawable.os_hyperos_global, true).takeIf { available.any { it.id == hyperGlobal.id } },
             // 0.5.42: on the tablets this is ColorOS 17 (the Pad 4 build), with ColorOS's artwork.
@@ -698,7 +702,7 @@ class SystemsFragment : Fragment() {
         }
     }
 
-    private data class CatalogEntry(val name: String, val image: ImageRef?, val art: Int, val supported: Boolean)
+    private data class CatalogEntry(val name: String, val image: ImageRef?, val art: Int, val supported: Boolean, val custom: com.fahadali.oneos.session.SessionPrefs.PickedImage? = null)
 
     private class CarouselHolder(val box: android.widget.FrameLayout) : androidx.recyclerview.widget.RecyclerView.ViewHolder(box)
 
@@ -732,6 +736,30 @@ class SystemsFragment : Fragment() {
         })
         badge.setCompoundDrawablesRelativeWithIntrinsicBounds(R.drawable.ic_catalog_device, 0, 0, 0)
         badge.compoundDrawablePadding = dp(8)
+        val custom = entry.custom
+        if (custom != null) {
+            badge.text = "Custom"
+            val openCustom = {
+                SessionPrefs.setPicked(ctx, custom.uri, custom.name, custom.bytes)
+                SessionPrefs.setSource(ctx, SessionPrefs.Source.GZ)
+                startActivity(Intent(ctx, ImageActivity::class.java))
+            }
+            v.findViewById<Button>(R.id.systems_primary).apply {
+                text = "Seç / Aç"
+                setOnClickListener { openCustom() }
+            }
+            v.setOnClickListener { openCustom() }
+            v.findViewById<View>(R.id.systems_more).setOnClickListener { anchor ->
+                androidx.appcompat.widget.PopupMenu(ctx, anchor, android.view.Gravity.END).apply {
+                    menu.add("Listeden kaldır").setOnMenuItemClickListener {
+                        SessionPrefs.removeCustomImage(ctx, custom.uri)
+                        redraw()
+                        true
+                    }
+                }.show()
+            }
+            return v
+        }
         // Not for this phone (0.4.43, UX audit): an Unsupported card used to run the whole setup flow and send
         // people to a download of several GB. Its button now says so, and nothing else on it starts setup.
         if (image == null || !entry.supported) {

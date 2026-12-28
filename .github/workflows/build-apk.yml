@@ -18,11 +18,12 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
 
-      - name: Install Android 37 SDK packages
+      - name: Install Android 37.0 SDK packages
         run: |
           SDKMGR="$(command -v sdkmanager || ls "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | sort -V | tail -n 1)"
-          yes | "$SDKMGR" --licenses > /dev/null
-          "$SDKMGR" "platform-tools" "platforms;android-37" "build-tools;35.0.0"
+          yes | "$SDKMGR" --licenses > /dev/null || true
+          "$SDKMGR" "platform-tools" "platforms;android-37.0" "build-tools;37.0.0"
+          ln -sfn "$ANDROID_HOME/platforms/android-37.0" "$ANDROID_HOME/platforms/android-37"
 
       - name: Grant execute permission for gradlew
         run: chmod +x app-android/gradlew
