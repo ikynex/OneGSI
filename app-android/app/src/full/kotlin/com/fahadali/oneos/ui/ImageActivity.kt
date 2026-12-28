@@ -262,8 +262,13 @@ class ImageFragment : CardsFragment() {
     private fun identity(card: LinearLayout, id: ImageIdentity, p: PhoneProfile, onPhone: Boolean) {
         val f = id.finding
         if (f.level == Level.OK) {
-            val system = Images.systemName(id.image, p)
-            CardRows.status(card, Level.OK, getString(if (onPhone) R.string.image_on_phone_ok else R.string.image_file_ok, system), null)
+            val label = if (f.title == "Custom system image ready") {
+                f.title
+            } else {
+                val system = Images.systemName(id.image, p)
+                getString(if (onPhone) R.string.image_on_phone_ok else R.string.image_file_ok, system)
+            }
+            CardRows.status(card, Level.OK, label, null)
             return
         }
         val m = Plain.of(f, id.image, p)
