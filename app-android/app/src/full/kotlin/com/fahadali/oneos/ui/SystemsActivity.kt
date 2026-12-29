@@ -753,7 +753,7 @@ class SystemsFragment : Fragment() {
             val openCustom = {
                 SessionPrefs.setPicked(ctx, custom.uri, custom.name, custom.bytes)
                 SessionPrefs.setSource(ctx, SessionPrefs.Source.GZ)
-                startActivity(Intent(ctx, PrepareActivity::class.java))
+                startActivity(Intent(ctx, MainActivity::class.java).putExtra("system_detail", true).putExtra("system_name", custom.name))
             }
             v.findViewById<Button>(R.id.systems_primary).apply {
                 text = if (resources.configuration.locales[0]?.language == "tr") "Aç" else "Open"

@@ -417,7 +417,7 @@ object SwitchGates {
                 when {
                     g.finding.id == ID_IMAGE && g.level == Level.BLOCK ->
                         g.copy(finding = Finding(ID_IMAGE, Level.OK, "Custom image", "Using user-selected image file.", "custom-image"))
-                    (g.finding.id == ID_ANDROID || g.finding.id == ID_PROFILE) && g.level == Level.BLOCK ->
+                    (g.finding.id == ID_ANDROID || g.finding.id == ID_PROFILE || g.finding.id == ID_INSTALLD) && g.level == Level.BLOCK ->
                         g.copy(finding = g.finding.copy(level = Level.INFO))
                     g.finding.id == Profiles.ID_NOTE_EXPECT_NO_START -> g
                     g.level == Level.WARN && (g.finding.id == ID_ANDROID || g.finding.id == ID_PROFILE || g.finding.id.startsWith("note-")) ->
