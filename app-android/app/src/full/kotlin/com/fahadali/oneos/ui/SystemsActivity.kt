@@ -738,7 +738,7 @@ class SystemsFragment : Fragment() {
         badge.compoundDrawablePadding = dp(8)
         val custom = entry.custom
         if (custom != null) {
-            badge.text = "Custom"
+            badge.text = custom.name ?: "Custom"
             val openCustom = {
                 SessionPrefs.setPicked(ctx, custom.uri, custom.name, custom.bytes)
                 SessionPrefs.setSource(ctx, SessionPrefs.Source.GZ)
