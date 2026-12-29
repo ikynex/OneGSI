@@ -99,7 +99,7 @@ object SessionPrefs {
             .remove("image_sha256")
             .remove("image_hashed")
             .apply()
-        val existing = customImages(ctx).filterNot { it.uri == uri }
+        val existing = customImages(ctx).filterNot { it.uri == uri || (name != null && bytes != null && it.name == name && it.bytes == bytes) }
         saveCustomImages(ctx, listOf(PickedImage(uri, name, bytes, null, null)) + existing)
     }
 

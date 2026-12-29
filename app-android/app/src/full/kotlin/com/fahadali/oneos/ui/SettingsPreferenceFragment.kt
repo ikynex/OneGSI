@@ -52,7 +52,20 @@ class SettingsPreferenceFragment : InsetPreferenceFragment() {
             })
         }
         val setup = category(R.string.advanced_card_system)
-        row(setup, R.string.image_title, R.string.advanced_file_summary, OuiIcons.drawable.ic_oui_folder_open, ImageActivity::class.java)
+        val pickedFile = SessionPrefs.picked(ctx)
+        val isTr = resources.configuration.locales[0]?.language == "tr"
+        setup.addDescribedPreference(Preference(ctx).apply {
+            key = "setting_pick_image"
+            title = if (pickedFile != null) {
+                if (isTr) "Yeni dosya seç" else "Choose new file"
+            } else {
+                getString(R.string.image_title)
+            }
+            summary = pickedFile?.name ?: getString(R.string.advanced_file_summary)
+            isIconSpaceReserved = true
+            setIcon(OuiIcons.drawable.ic_oui_folder_open)
+            setOnPreferenceClickListener { startActivity(Intent(ctx, ImageActivity::class.java)); true }
+        })
         row(setup, R.string.space_title, R.string.advanced_space_summary, OuiIcons.drawable.ic_oui_manage_storage_outline, OldStagesActivity::class.java)
         row(setup, R.string.prepare_title, R.string.advanced_setup_summary, OuiIcons.drawable.ic_oui_refresh, PrepareActivity::class.java)
         setup.addDescribedPreference(Preference(ctx).apply {

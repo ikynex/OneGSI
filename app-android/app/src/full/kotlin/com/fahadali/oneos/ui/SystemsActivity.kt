@@ -121,6 +121,17 @@ open class SystemsActivity : ToolbarActivity() {
                 }
             }
         }
+        val prev = SessionPrefs.picked(this)
+        val sameFile = prev != null && (prev.uri == uri || (name != null && size != null && prev.name == name && prev.size == size))
+        if (sameFile) {
+            val tr = resources.configuration.locales[0]?.language == "tr"
+            Toast.makeText(
+                this,
+                if (tr) "Bu dosya zaten seçili" else "This file is already selected",
+                Toast.LENGTH_SHORT,
+            ).show()
+            return
+        }
         SessionPrefs.setPicked(this, uri, name, size)
         SessionPrefs.setSource(this, SessionPrefs.Source.GZ)
         (supportFragmentManager.findFragmentById(R.id.fragment_container) as? SystemsFragment)?.afterPick(pickFor)
@@ -745,7 +756,7 @@ class SystemsFragment : Fragment() {
                 startActivity(Intent(ctx, PrepareActivity::class.java))
             }
             v.findViewById<Button>(R.id.systems_primary).apply {
-                text = "Seç / Aç"
+                text = if (resources.configuration.locales[0]?.language == "tr") "Aç" else "Open"
                 setOnClickListener { openCustom() }
             }
             v.setOnClickListener { openCustom() }

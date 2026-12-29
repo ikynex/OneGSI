@@ -411,7 +411,22 @@ object SwitchGates {
                 ),
             )
         }
-        return GateReport(phase, profile, image, set, out, SpaceRule.launch(input.stage?.dataStaged == true))
+        val isCustomImage = !switching && input.imageFile != null && image == null
+        val finalGates = if (isCustomImage) {
+            out.map { g ->
+                when {
+                    g.finding.id == ID_IMAGE && g.level == Level.BLOCK ->
+                        g.copy(finding = Finding(ID_IMAGE, Level.OK, "Custom image", "Using user-selected image file.", "custom-image"))
+                    (g.finding.id == ID_ANDROID || g.finding.id == ID_PROFILE) && g.level == Level.BLOCK ->
+                        g.copy(finding = g.finding.copy(level = Level.INFO))
+                    g.finding.id == Profiles.ID_NOTE_EXPECT_NO_START -> g
+                    g.level == Level.WARN && (g.finding.id == ID_ANDROID || g.finding.id == ID_PROFILE || g.finding.id.startsWith("note-")) ->
+                        g.copy(finding = g.finding.copy(level = Level.INFO))
+                    else -> g
+                }
+            }
+        } else out
+        return GateReport(phase, profile, image, set, finalGates, SpaceRule.launch(input.stage?.dataStaged == true))
     }
 
     private fun block(id: String, title: String, detail: String, reason: String) = Finding(id, Level.BLOCK, title, detail, reason)
