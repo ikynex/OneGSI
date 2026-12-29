@@ -10,7 +10,7 @@ import dev.oneuiproject.oneui.popover.PopOverOptions
 
 class LauncherActivity : SystemsActivity() {
     override val screenTitle: CharSequence get() = android.text.SpannableString(getString(R.string.app_name)).apply {
-        setSpan(android.text.style.ForegroundColorSpan(getColor(R.color.oneos_blue)), length - 2, length, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+        setSpan(android.text.style.ForegroundColorSpan(getColor(R.color.oneos_blue)), indexOf('i'), indexOf('i') + 1, android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
     }
     override fun onCreate(savedInstanceState: android.os.Bundle?) {
         super.onCreate(savedInstanceState)

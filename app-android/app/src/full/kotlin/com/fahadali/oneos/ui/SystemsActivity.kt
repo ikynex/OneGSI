@@ -742,7 +742,7 @@ class SystemsFragment : Fragment() {
             val openCustom = {
                 SessionPrefs.setPicked(ctx, custom.uri, custom.name, custom.bytes)
                 SessionPrefs.setSource(ctx, SessionPrefs.Source.GZ)
-                startActivity(Intent(ctx, ImageActivity::class.java))
+                startActivity(Intent(ctx, PrepareActivity::class.java))
             }
             v.findViewById<Button>(R.id.systems_primary).apply {
                 text = "Seç / Aç"
