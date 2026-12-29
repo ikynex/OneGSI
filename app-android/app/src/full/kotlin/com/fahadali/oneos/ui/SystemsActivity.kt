@@ -122,7 +122,7 @@ open class SystemsActivity : ToolbarActivity() {
             }
         }
         val prev = SessionPrefs.picked(this)
-        val sameFile = prev != null && (prev.uri == uri || (name != null && size != null && prev.name == name && prev.size == size))
+        val sameFile = prev != null && (prev.uri == uri || (name != null && size != null && prev.name == name && prev.bytes == size))
         if (sameFile) {
             val tr = resources.configuration.locales[0]?.language == "tr"
             Toast.makeText(
