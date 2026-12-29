@@ -9,7 +9,7 @@
     <string name="setup_preview_boot_message">此处仅预览确认弹窗。One UI 将保持运行，不会执行任何 Root 命令。</string>
     <string name="setup_preview_finish">结束预览</string>
     <string name="setup_preview_complete">预览完成</string>
-    <string name="setup_preview_busy">请等待当前 OneOS 操作完成后再预览配置。</string>
+    <string name="setup_preview_busy">请等待当前 OneGSI 操作完成后再预览配置。</string>
     <string name="setup_preview_cancelled">已取消预览，未修改任何系统文件。</string>
     <string name="setup_preview_finished">配置预览已结束，未修改任何系统文件。</string>
 </resources>

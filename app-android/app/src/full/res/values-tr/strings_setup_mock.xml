@@ -6,8 +6,8 @@
     <string name="setup_check_phone">Telefonunuz kontrol ediliyor</string>
     <string name="setup_check_files">İndirilen dosya kontrol ediliyor</string>
     <string name="setup_image">Sistem hazırlanıyor</string>
-    <string name="setup_files_patches">OneOS düzeltmeleri ekleniyor</string>
-    <string name="setup_download_files">OneOS düzeltmeleri indiriliyor</string>
+    <string name="setup_files_patches">OneGSI düzeltmeleri ekleniyor</string>
+    <string name="setup_download_files">OneGSI düzeltmeleri indiriliyor</string>
     <string name="setup_table">Uygulama kurulumları hazırlanıyor</string>
     <string name="setup_session">Sistem geçişi ayarları kaydediliyor</string>
     <string name="setup_cleanup">Son düzenlemeler yapılıyor</string>
@@ -27,5 +27,5 @@
     <string name="setup_stop_title">%1$s sisteminin kurulumu durdurulsun mu?</string>
     <string name="setup_keep_going">Devam et</string>
     <string name="setup_wait_check">Önce telefonunuz kontrol ediliyor. Birazdan Kur seçeneğine tekrar dokunun.</string>
-    <string name="setup_no_profile">OneOS bu telefon için bir sistem sunmadığından kurulum gerçekleştirilemiyor.</string>
+    <string name="setup_no_profile">OneGSI bu telefon için bir sistem sunmadığından kurulum gerçekleştirilemiyor.</string>
 </resources>

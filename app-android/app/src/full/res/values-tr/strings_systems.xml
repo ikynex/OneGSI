@@ -5,7 +5,7 @@
     <string name="systems_subtitle_unknown">One UI olduğu gibi kalır.</string>
     <string name="systems_reading">Bu telefon okunuyor…</string>
     <string name="systems_none_title">Bu telefon için henüz sistem yok</string>
-    <string name="systems_none_line">OneOS\'un bu sürümünde bu telefon için uygun bir sistem bulunmuyor. Nedenini Ayarlar › OneOS ekibi için bölümündeki Telefon ayrıntıları kısmında görebilirsiniz.</string>
+    <string name="systems_none_line">OneGSI\'un bu sürümünde bu telefon için uygun bir sistem bulunmuyor. Nedenini Ayarlar › OneGSI ekibi için bölümündeki Telefon ayrıntıları kısmında görebilirsiniz.</string>
     <string name="systems_chip_android">Android %1$s</string>
     <string name="systems_chip_tested">Bu telefonda test edildi</string>
     <string name="systems_chip_untested">Bu telefonda henüz test edilmedi</string>
@@ -59,7 +59,7 @@
     <string name="setup_state_pending">henüz başlamadı</string>
     <string name="setup_state_stopped">durduruldu</string>
     <string name="setup_state_failed">tamamlanamadı</string>
-    <string name="setup_keep_open">OneOS\'u açık tutun ve telefonunuzun şarjda olduğundan emin olun.</string>
+    <string name="setup_keep_open">OneGSI\'u açık tutun ve telefonunuzun şarjda olduğundan emin olun.</string>
     <string name="setup_stop">Durdur</string>
     <string name="setup_stopping">Durduruluyor…</string>
     <string name="setup_done_title">%1$s hazır</string>
@@ -77,7 +77,7 @@
     <string name="setup_idle_title">Devam eden bir kurulum yok</string>
     <string name="setup_idle_subtitle">Bir sistem kurmak için ana ekrandan sistem seçin.</string>
     <string name="setup_details">Ayrıntılar</string>
-    <string name="setup_details_summary">OneOS ekibi için tüm adımlar</string>
+    <string name="setup_details_summary">OneGSI ekibi için tüm adımlar</string>
     <string name="setup_details_result">Verilen sonuç</string>
     <string name="setup_details_moved">Eski kopyalar olarak saklandı</string>
     <string name="setup_expanded">Genişletildi</string>
@@ -85,6 +85,6 @@
     <string name="systems_mirror_title">%1$s indirme kaynağı</string>
     <string name="systems_pick_on_phone">Zaten indirdiniz mi? Dosyayı bu telefondan seçin</string>
     <string name="systems_mirror_sourceforge">SourceForge: En yakın yansı, indirmeye kaldığınız yerden devam edebilirsiniz</string>
-    <string name="systems_mirror_drive">Google Drive: OneOS klasörü (genellikle daha hızlı)</string>
-    <string name="systems_mirror_gofile">gofile: OneOS klasörü</string>
+    <string name="systems_mirror_drive">Google Drive: OneGSI klasörü (genellikle daha hızlı)</string>
+    <string name="systems_mirror_gofile">gofile: OneGSI klasörü</string>
 </resources>

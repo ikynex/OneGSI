@@ -12,7 +12,7 @@
     <string name="system_page_patches">补丁</string>
     <string name="system_page_root">Root 与模块</string>
     <string name="system_page_help">帮助</string>
-    <string name="system_page_report_line">向 OneOS 团队发送日志与问题说明</string>
+    <string name="system_page_report_line">向 OneGSI 团队发送日志与问题说明</string>
     <string name="system_page_patch_updates">补丁更新</string>
     <string name="system_page_guest_root">客体 Root</string>
     <string name="system_page_reading">读取中…</string>

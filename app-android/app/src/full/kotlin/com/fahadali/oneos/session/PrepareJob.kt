@@ -375,8 +375,10 @@ object PrepareJob : BackgroundJob<PrepareJob.State>(State(), "oneos-prepare") {
                 ?.let { m -> Images.byId(m.imageId)?.takeIf { profile.choice(it.id) != null } }
             // An interrupted setup has no marker, but root can identify its raw image.
             ?: profile.images().firstOrNull { st.partial && st.rawVerifiedSha256 == it.rawSha256 }
+        val identified = picked?.let { ImageIdentifier.identify(it.check, profile).image?.takeIf { i -> profile.choice(i.id) != null } }
+        val isCustomPick = plan.source != SessionPrefs.Source.ON_PHONE && picked != null && identified == null && SessionPrefs.source(app) == SessionPrefs.Source.GZ
         val candidate = if (plan.source == SessionPrefs.Source.ON_PHONE) stagedCandidate else
-            picked?.let { ImageIdentifier.identify(it.check, profile).image?.takeIf { i -> profile.choice(i.id) != null } } ?: stagedCandidate
+            if (isCustomPick) null else (identified ?: stagedCandidate)
         update(state.copy(image = candidate))
         val auto = candidate?.let { SetupPlan.decide(st, it, profile, BuildConfig.VERSION_CODE, hasDownload = picked != null) }
         update(state.copy(plan = auto))

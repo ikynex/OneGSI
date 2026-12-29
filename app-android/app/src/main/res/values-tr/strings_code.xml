@@ -51,7 +51,7 @@
     <string name="device_session_needs">"Tipik bir %1$s imajıyla bir oturum için gereken alan: yaklaşık "</string>
     <string name="device_charging">, şarj oluyor</string>
     <string name="device_not_charging">, şarj olmuyor</string>
-    <string name="device_bootloader_locked">Kilitli (OneOS kilitliyken de çalışır; hiçbir şey flashlanmaz)</string>
+    <string name="device_bootloader_locked">Kilitli (OneGSI kilitliyken de çalışır; hiçbir şey flashlanmaz)</string>
     <string name="device_bootloader_unlocked">Kilidi açık</string>
     <string name="device_lock_set">Ayarlı (PIN, desen veya şifre). Geçiş yapmadan önce kaldırın.</string>
     <string name="device_displays_none">Görünür ekran yok</string>
@@ -65,7 +65,7 @@
     <string name="device_su_not_found">%1$s için su bulunamadı: %2$s</string>
     <string name="device_root_refused">Root reddedildi: %1$s</string>
     <string name="device_check_failed">Kontrol başarısız: %1$s</string>
-    <string name="device_verdict_ok">Bu telefonda OneOS\'u engelleyen bir şey bulunamadı. %1$s</string>
+    <string name="device_verdict_ok">Bu telefonda OneGSI\'u engelleyen bir şey bulunamadı. %1$s</string>
     <string name="device_not_reported">Bildirilmedi</string>
     <string name="device_verdict_warn">Aşağıda %1$s var, inceleyin. %2$s</string>
     <plurals name="device_warnings_count">

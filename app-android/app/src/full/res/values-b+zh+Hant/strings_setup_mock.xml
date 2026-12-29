@@ -6,8 +6,8 @@
     <string name="setup_check_phone">正在檢查您的手機</string>
     <string name="setup_check_files">正在檢查下載檔案</string>
     <string name="setup_image">正在準備系統</string>
-    <string name="setup_files_patches">正在加入 OneOS 修正項目</string>
-    <string name="setup_download_files">正在下載 OneOS 修正項目</string>
+    <string name="setup_files_patches">正在加入 OneGSI 修正項目</string>
+    <string name="setup_download_files">正在下載 OneGSI 修正項目</string>
     <string name="setup_table">正在準備應用程式安裝環境</string>
     <string name="setup_session">正在儲存切換設定</string>
     <string name="setup_cleanup">正在整理收尾</string>
@@ -27,5 +27,5 @@
     <string name="setup_stop_title">要停止設定 %1$s 嗎？</string>
     <string name="setup_keep_going">繼續設定</string>
     <string name="setup_wait_check">正在優先檢查您的手機，請稍後再輕觸「設定」。</string>
-    <string name="setup_no_profile">OneOS 尚未提供適用於此手機的系統，因此無法進行設定。</string>
+    <string name="setup_no_profile">OneGSI 尚未提供適用於此手機的系統，因此無法進行設定。</string>
 </resources>

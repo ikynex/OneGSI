@@ -22,14 +22,14 @@
     <string name="profile_note_profile_vendor_older_title">Daha eski vendor yazılımı</string>
     <string name="profile_note_profile_vendor_older_detail">Bu telefonda vendor API %1$s ve kernel %2$s bulunuyor; diğer sistemlerin ekran yolu yalnızca vendor API 202504 (Snapdragon 8 Elite Gen 5) üzerinde çalıştırıldı.</string>
     <string name="profile_note_profile_expect_no_start_title">Büyük olasılıkla başlamayacak</string>
-    <string name="profile_note_profile_expect_no_start_detail">Bu telefonda vendor API 33 (Android 13) ve kernel 5.15 bulunuyor; diğer sistemler yalnızca vendor API 202404 ve üzeri sürümlerde çalıştırıldı. Ekran siyah kalırsa OneOS kendiliğinden One UI\'ye döner; sonrasında oturum günlüklerini paylaşın.</string>
+    <string name="profile_note_profile_expect_no_start_detail">Bu telefonda vendor API 33 (Android 13) ve kernel 5.15 bulunuyor; diğer sistemler yalnızca vendor API 202404 ve üzeri sürümlerde çalıştırıldı. Ekran siyah kalırsa OneGSI kendiliğinden One UI\'ye döner; sonrasında oturum günlüklerini paylaşın.</string>
     <string name="profile_note_profile_exynos_title">Exynos üzerinde ilk çalıştırmalar</string>
-    <string name="profile_note_profile_exynos_detail">Exynos telefonlarda şimdiye kadar yalnızca birkaç test oturumu yapıldı. Ekran, telefon aramaları, Wi-Fi veya ses çalışmayabilir; ekran siyah kalırsa OneOS kendiliğinden One UI\'ye döner. Sonrasında oturum günlüklerini paylaşın.</string>
+    <string name="profile_note_profile_exynos_detail">Exynos telefonlarda şimdiye kadar yalnızca birkaç test oturumu yapıldı. Ekran, telefon aramaları, Wi-Fi veya ses çalışmayabilir; ekran siyah kalırsa OneGSI kendiliğinden One UI\'ye döner. Sonrasında oturum günlüklerini paylaşın.</string>
     <string name="profile_note_profile_mediatek_title">MediaTek üzerinde ilk çalıştırmalar</string>
-    <string name="profile_note_profile_mediatek_detail">MediaTek telefonlarda daha önce OneOS çalıştırılmadı. Ekran, parlaklık, telefon aramaları, Wi-Fi veya ses çalışmayabilir; ekran siyah kalırsa OneOS kendiliğinden One UI\'ye döner. Sonrasında oturum günlüklerini paylaşın.</string>
+    <string name="profile_note_profile_mediatek_detail">MediaTek telefonlarda daha önce OneGSI çalıştırılmadı. Ekran, parlaklık, telefon aramaları, Wi-Fi veya ses çalışmayabilir; ekran siyah kalırsa OneGSI kendiliğinden One UI\'ye döner. Sonrasında oturum günlüklerini paylaşın.</string>
     <string name="profile_note_profile_fold4_issues_title">Fold4\'te bilinen sorunlar</string>
     <string name="profile_note_profile_fold4_issues_detail">OxygenOS 16, Galaxy Z Fold4 üzerinde bilinen kısıtlamalarla açılır: kamera çalışmaz, kapak ekranı sabit parlaklıkta ve sönük kalır ve telefon ısınır.</string>
     <string name="profile_note_profile_tablet_title">Galaxy Tab üzerinde ilk çalıştırmalar</string>
-    <string name="profile_note_profile_tablet_detail">Galaxy Tab cihazlar OneOS için yenidir (test aşamasında): tabletler için ColorOS 17 henüz bir tablette çalıştırılmadı. Ekran, ses, S Pen veya klavyeli kılıf çalışmayabilir; ekran siyah kalırsa OneOS kendiliğinden One UI\'ye döner. Sonrasında oturum günlüklerini paylaşın.</string>
+    <string name="profile_note_profile_tablet_detail">Galaxy Tab cihazlar OneGSI için yenidir (test aşamasında): tabletler için ColorOS 17 henüz bir tablette çalıştırılmadı. Ekran, ses, S Pen veya klavyeli kılıf çalışmayabilir; ekran siyah kalırsa OneGSI kendiliğinden One UI\'ye döner. Sonrasında oturum günlüklerini paylaşın.</string>
     <string name="profile_note_expect_no_start_ack">%1$s sisteminin bu telefonda büyük olasılıkla başlamayacağını anlıyorum ve sonrasında oturum günlüklerini paylaşacağım</string>
 </resources>

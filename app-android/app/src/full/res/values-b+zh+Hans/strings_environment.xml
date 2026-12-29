@@ -6,7 +6,7 @@
     <string name="environment_battery">电池</string>
     <string name="environment_lock">屏幕锁定</string>
     <string name="environment_guest_root">客体 Root 权限</string>
-    <string name="environment_guest_root_status">已通过 OneOS 现有的客体 Root 桥接启用</string>
+    <string name="environment_guest_root_status">已通过 OneGSI 现有的客体 Root 桥接启用</string>
     <string name="environment_no_root">未检测到 Root</string>
     <string name="environment_lock_off">已关闭</string>
     <string name="environment_lock_on">已开启</string>
@@ -15,10 +15,10 @@
     <string name="environment_active">正在运行 %1$s</string>
     <string name="environment_apps">应用</string>
     <string name="environment_bring_summary">从 One UI 迁移应用，连同其数据和登录状态</string>
-    <string name="environment_report">向 OneOS 团队反馈问题</string>
+    <string name="environment_report">向 OneGSI 团队反馈问题</string>
     <string name="environment_checking">正在检测本机和已配置的系统…</string>
     <string name="environment_busy_logs">正在保存上次会话的日志（已清除个人数据）。完成后即可启动或更新，通常只需几分钟。</string>
-    <string name="environment_busy_other">OneOS 正在完成另一项任务。完成后即可启动或更新。</string>
+    <string name="environment_busy_other">OneGSI 正在完成另一项任务。完成后即可启动或更新。</string>
     <string name="environment_preview">预览模式 · 模拟环境与启动</string>
     <string name="switch_blocked_now">自上次检查以来有状态发生变化。请在系统页面查看阻止切换的原因。</string>
     <string name="boot_cannot_cancel">现在无法取消</string>

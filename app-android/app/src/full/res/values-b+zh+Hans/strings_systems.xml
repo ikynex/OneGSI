@@ -5,7 +5,7 @@
     <string name="systems_subtitle_unknown">One UI 将保持原样。</string>
     <string name="systems_reading">正在读取本机信息…</string>
     <string name="systems_none_title">暂未提供适配本机的系统</string>
-    <string name="systems_none_line">当前版本的 OneOS 暂未提供适配本机的系统。可在“设置 › 提供给 OneOS 团队 › 手机详情”中查看原因。</string>
+    <string name="systems_none_line">当前版本的 OneGSI 暂未提供适配本机的系统。可在“设置 › 提供给 OneGSI 团队 › 手机详情”中查看原因。</string>
     <string name="systems_chip_android">Android %1$s</string>
     <string name="systems_chip_tested">已在本机型测试</string>
     <string name="systems_chip_untested">尚未在本机型测试</string>
@@ -59,7 +59,7 @@
     <string name="setup_state_pending">尚未开始</string>
     <string name="setup_state_stopped">已停止</string>
     <string name="setup_state_failed">未完成</string>
-    <string name="setup_keep_open">请保持 OneOS 在前台运行，并让手机保持充电。</string>
+    <string name="setup_keep_open">请保持 OneGSI 在前台运行，并让手机保持充电。</string>
     <string name="setup_stop">停止</string>
     <string name="setup_stopping">正在停止…</string>
     <string name="setup_done_title">%1$s 已就绪</string>
@@ -77,7 +77,7 @@
     <string name="setup_idle_title">当前没有正在配置的系统</string>
     <string name="setup_idle_subtitle">请在主屏幕选择一个系统进行配置。</string>
     <string name="setup_details">详细信息</string>
-    <string name="setup_details_summary">每一步详情，提供给 OneOS 团队</string>
+    <string name="setup_details_summary">每一步详情，提供给 OneGSI 团队</string>
     <string name="setup_details_result">返回信息</string>
     <string name="setup_details_moved">已保留为旧副本</string>
     <string name="setup_expanded">已展开</string>
@@ -85,6 +85,6 @@
     <string name="systems_mirror_title">选择 %1$s 的下载源</string>
     <string name="systems_pick_on_phone">已下载？从本机选择文件</string>
     <string name="systems_mirror_sourceforge">SourceForge：就近镜像，支持断点续传</string>
-    <string name="systems_mirror_drive">Google Drive：OneOS 文件夹（通常较快）</string>
-    <string name="systems_mirror_gofile">gofile：OneOS 文件夹</string>
+    <string name="systems_mirror_drive">Google Drive：OneGSI 文件夹（通常较快）</string>
+    <string name="systems_mirror_gofile">gofile：OneGSI 文件夹</string>
 </resources>

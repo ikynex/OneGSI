@@ -382,7 +382,9 @@ class StatusHomeFragment : Fragment(R.layout.home_content) {
         val outcome = s.last?.outcome?.takeIf { s.kind == HomeState.Kind.WELCOME_BACK }
         // No system in play (checking, nothing set up, no root, an unsupported phone): the OneOS mark, not
         // another system's artwork (the fallback was ColorOS's, with its name painted on; 0.4.43, UX audit).
-        val noSystem = s.image == null && outcome == null
+        val customName = activity?.intent?.getStringExtra("system_name")
+        val isCustom = !customName.isNullOrBlank() && s.kind == HomeState.Kind.NOTHING_SET_UP
+        val noSystem = (s.image == null && outcome == null) || isCustom
         root.findViewById<OsArtworkView>(R.id.home_hero_art).apply {
             if (!noSystem) bind(s.image)
             visibility = if (outcome == null && !noSystem) View.VISIBLE else View.GONE
@@ -394,7 +396,8 @@ class StatusHomeFragment : Fragment(R.layout.home_content) {
                 noSystem -> setImageResource(R.drawable.ic_oneos_mark)
             }
         }
-        val (title, line) = heroText(s)
+        val (rawTitle, line) = heroText(s)
+        val title = if (isCustom) customName!! else rawTitle
         root.findViewById<TextView>(R.id.home_hero_title).text = title
         root.findViewById<TextView>(R.id.home_hero_line).apply {
             text = line

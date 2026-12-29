@@ -22,13 +22,13 @@
     <string name="gm_uninstall_msg">Изменение вступит в силу при следующем перезапуске гостевой системы. В текущем сеансе файлы модулей останутся без изменений.</string>
     <string name="gm_change_saved_restart">Изменение сохранено и вступит в силу при следующем перезапуске гостевой системы</string>
     <string name="gm_restart_q">Перезапустить гостевую систему?</string>
-    <string name="gm_restart_msg">Приложения гостевой системы закроются, и отложенные изменения модулей будут применены. OneUI останется остановленной во время перезапуска гостевой системы. Если восстановление не удастся, OneOS вернётся в OneUI.</string>
+    <string name="gm_restart_msg">Приложения гостевой системы закроются, и отложенные изменения модулей будут применены. OneUI останется остановленной во время перезапуска гостевой системы. Если восстановление не удастся, OneGSI вернётся в OneUI.</string>
     <string name="gm_webui_title">WebUI модуля</string>
     <string name="gm_webui_back">Вернуться к модулям гостевой системы</string>
     <string name="gm_main_reading">Получение данных среды выполнения гостевой системы…</string>
     <string name="gm_main_root">Root</string>
     <string name="gm_main_root_status">Состояние root-доступа</string>
-    <string name="gm_main_root_active">Предоставлен · Среда выполнения гостевой системы OneOS</string>
+    <string name="gm_main_root_active">Предоставлен · Среда выполнения гостевой системы OneGSI</string>
     <string name="gm_main_inactive">Не предоставлен</string>
     <string name="gm_main_root_permissions">Root-права</string>
     <string name="gm_main_root_permissions_hint">Управление доступом для приложений в гостевой системе</string>

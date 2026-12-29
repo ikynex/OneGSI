@@ -22,13 +22,13 @@
     <string name="gm_uninstall_msg">此更改将在下次重启客体系统时生效。当前会话将继续保留现有模块文件。</string>
     <string name="gm_change_saved_restart">更改已保存，将于下次重启客体系统时生效</string>
     <string name="gm_restart_q">重启当前客体系统？</string>
-    <string name="gm_restart_msg">客体系统中的应用将会关闭，待生效的模块更改将被应用。客体系统重启期间 One UI 保持停止状态。如果恢复失败，OneOS 将返回 One UI。</string>
+    <string name="gm_restart_msg">客体系统中的应用将会关闭，待生效的模块更改将被应用。客体系统重启期间 One UI 保持停止状态。如果恢复失败，OneGSI 将返回 One UI。</string>
     <string name="gm_webui_title">模块 WebUI</string>
     <string name="gm_webui_back">返回客体模块</string>
     <string name="gm_main_reading">正在读取客体运行时…</string>
     <string name="gm_main_root">Root</string>
     <string name="gm_main_root_status">Root 状态</string>
-    <string name="gm_main_root_active">已激活 · OneOS 客体运行时</string>
+    <string name="gm_main_root_active">已激活 · OneGSI 客体运行时</string>
     <string name="gm_main_inactive">未激活</string>
     <string name="gm_main_root_permissions">Root 权限</string>
     <string name="gm_main_root_permissions_hint">管理当前客体系统中应用的 Root 权限</string>

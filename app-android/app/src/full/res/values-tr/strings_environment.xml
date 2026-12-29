@@ -6,7 +6,7 @@
     <string name="environment_battery">Pil</string>
     <string name="environment_lock">Ekran kilidi</string>
     <string name="environment_guest_root">Misafir Root erişimi</string>
-    <string name="environment_guest_root_status">OneOS\'un mevcut misafir Root köprüsü tarafından etkinleştirildi</string>
+    <string name="environment_guest_root_status">OneGSI\'un mevcut misafir Root köprüsü tarafından etkinleştirildi</string>
     <string name="environment_no_root">Root algılanmadı</string>
     <string name="environment_lock_off">Kapalı</string>
     <string name="environment_lock_on">Açık</string>
@@ -15,10 +15,10 @@
     <string name="environment_active">%1$s etkin</string>
     <string name="environment_apps">Uygulamalar</string>
     <string name="environment_bring_summary">One UI\'daki uygulamalarınızı verileri ve oturum açma bilgilerinizle birlikte taşıyın</string>
-    <string name="environment_report">Sorunu OneOS ekibine bildirin</string>
+    <string name="environment_report">Sorunu OneGSI ekibine bildirin</string>
     <string name="environment_checking">Telefon ve hazırlanan sistem kontrol ediliyor…</string>
     <string name="environment_busy_logs">Son oturumun günlükleri kaydediliyor (kişisel veriler kaldırıldı). Bu işlem tamamlandığında, genellikle birkaç dakika içinde Önyükleme ve Güncelleme işlemleri başlatılabilir.</string>
-    <string name="environment_busy_other">OneOS başka bir görevi tamamlıyor. İşlem bittiğinde Önyükleme ve Güncelleme başlatılabilir.</string>
+    <string name="environment_busy_other">OneGSI başka bir görevi tamamlıyor. İşlem bittiğinde Önyükleme ve Güncelleme başlatılabilir.</string>
     <string name="environment_preview">Önizleme modu · simüle edilmiş ortam ve önyükleme</string>
     <string name="switch_blocked_now">Son kontrolden bu yana bir şey değişti. İşlemi engelleyen nedeni görmek için sistemin sayfasını inceleyin.</string>
     <string name="boot_cannot_cancel">Şu anda iptal edilemiyor</string>

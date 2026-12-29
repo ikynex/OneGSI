@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-    <string name="onboarding_welcome">歡迎使用 OneOS</string>
+    <string name="onboarding_welcome">歡迎使用 OneGSI</string>
     <string name="onboarding_start">開始使用</string>
     <string name="onboarding_prerequisites">事前準備</string>
     <string name="onboarding_root">Root 管理程式</string>
@@ -11,8 +11,8 @@
     <string name="onboarding_lock_summary">切換系統前必須先關閉螢幕鎖定（PIN 碼、圖形、密碼、指紋與臉部辨識），以確保萬一發生異常時 One UI 的資料安全無虞。</string>
     <string name="onboarding_lock_on">已開啟 · 切換前請先關閉</string>
     <string name="onboarding_lock_off">已關閉 · 已就緒</string>
-    <string name="onboarding_root_found">已偵測到 %1$s · 設定時 OneOS 會要求授權</string>
-    <string name="onboarding_experimental">OneOS 仍處於實驗階段</string>
+    <string name="onboarding_root_found">已偵測到 %1$s · 設定時 OneGSI 會要求授權</string>
+    <string name="onboarding_experimental">OneGSI 仍處於實驗階段</string>
     <string name="onboarding_experimental_summary">本應用程式無須刷機即可將裝置從 One UI 切換至另一套系統，使用期間可能會出現異常或問題。</string>
     <string name="onboarding_backup">備份您的資料</string>
     <string name="onboarding_backup_summary">請先備份您的帳號與重要資料。</string>

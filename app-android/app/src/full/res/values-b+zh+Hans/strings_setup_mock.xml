@@ -6,8 +6,8 @@
     <string name="setup_check_phone">正在检测本机</string>
     <string name="setup_check_files">正在校验下载文件</string>
     <string name="setup_image">正在准备系统</string>
-    <string name="setup_files_patches">正在添加 OneOS 修复补丁</string>
-    <string name="setup_download_files">正在下载 OneOS 修复补丁</string>
+    <string name="setup_files_patches">正在添加 OneGSI 修复补丁</string>
+    <string name="setup_download_files">正在下载 OneGSI 修复补丁</string>
     <string name="setup_table">正在准备应用安装环境</string>
     <string name="setup_session">正在保存切换设置</string>
     <string name="setup_cleanup">正在收尾清理</string>
@@ -27,5 +27,5 @@
     <string name="setup_stop_title">确定停止配置 %1$s？</string>
     <string name="setup_keep_going">继续配置</string>
     <string name="setup_wait_check">正在检测本机，请稍后再点击“配置”。</string>
-    <string name="setup_no_profile">OneOS 暂未提供适配本机的系统，因此无法配置。</string>
+    <string name="setup_no_profile">OneGSI 暂未提供适配本机的系统，因此无法配置。</string>
 </resources>

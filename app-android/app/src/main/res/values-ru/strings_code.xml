@@ -51,7 +51,7 @@
     <string name="device_session_needs">"Для сеанса с обычным образом %1$s требуется около "</string>
     <string name="device_charging">, заряжается</string>
     <string name="device_not_charging">, не заряжается</string>
-    <string name="device_bootloader_locked">Заблокирован (OneOS работает с заблокированным загрузчиком; прошивка не выполняется)</string>
+    <string name="device_bootloader_locked">Заблокирован (OneGSI работает с заблокированным загрузчиком; прошивка не выполняется)</string>
     <string name="device_bootloader_unlocked">Разблокирован</string>
     <string name="device_lock_set">Установлена (PIN-код, графический ключ или пароль). Отключите блокировку перед переключением.</string>
     <string name="device_displays_none">Не обнаружено</string>
@@ -65,7 +65,7 @@
     <string name="device_su_not_found">su не найден для %1$s: %2$s</string>
     <string name="device_root_refused">В root-доступе отказано: %1$s</string>
     <string name="device_check_failed">Не удалось выполнить проверку: %1$s</string>
-    <string name="device_verdict_ok">Не обнаружено препятствий для работы OneOS на этом телефоне. %1$s</string>
+    <string name="device_verdict_ok">Не обнаружено препятствий для работы OneGSI на этом телефоне. %1$s</string>
     <string name="device_not_reported">Нет данных</string>
     <string name="device_verdict_warn">Ознакомьтесь с информацией ниже: %1$s. %2$s</string>
     <plurals name="device_warnings_count">

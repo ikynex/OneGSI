@@ -22,14 +22,14 @@
     <string name="profile_note_profile_vendor_older_title">底层 Vendor 版本较旧</string>
     <string name="profile_note_profile_vendor_older_detail">本机的 Vendor API 为 %1$s、内核为 %2$s；另一套系统的显示链路目前仅在 Vendor API 202504 (Snapdragon 8 Elite Gen 5) 上成功运行过。</string>
     <string name="profile_note_profile_expect_no_start_title">大概率无法启动</string>
-    <string name="profile_note_profile_expect_no_start_detail">本机的 Vendor API 为 33 (Android 13)、内核为 5.15；其他系统目前仅在 Vendor API 202404 及以上版本成功运行过。若一直黑屏，OneOS 会自动返回 One UI；返回后请分享会话日志。</string>
+    <string name="profile_note_profile_expect_no_start_detail">本机的 Vendor API 为 33 (Android 13)、内核为 5.15；其他系统目前仅在 Vendor API 202404 及以上版本成功运行过。若一直黑屏，OneGSI 会自动返回 One UI；返回后请分享会话日志。</string>
     <string name="profile_note_profile_exynos_title">Exynos 平台早期适配</string>
-    <string name="profile_note_profile_exynos_detail">Exynos 机型目前仅有少量测试会话。屏幕、通话、Wi-Fi 或声音可能无法正常工作；若一直黑屏，OneOS 会自动返回 One UI。返回后请分享会话日志。</string>
+    <string name="profile_note_profile_exynos_detail">Exynos 机型目前仅有少量测试会话。屏幕、通话、Wi-Fi 或声音可能无法正常工作；若一直黑屏，OneGSI 会自动返回 One UI。返回后请分享会话日志。</string>
     <string name="profile_note_profile_mediatek_title">MediaTek 平台首次适配</string>
-    <string name="profile_note_profile_mediatek_detail">MediaTek 机型此前尚未运行过 OneOS。屏幕、亮度、通话、Wi-Fi 或声音可能无法正常工作；若一直黑屏，OneOS 会自动返回 One UI。返回后请分享会话日志。</string>
+    <string name="profile_note_profile_mediatek_detail">MediaTek 机型此前尚未运行过 OneGSI。屏幕、亮度、通话、Wi-Fi 或声音可能无法正常工作；若一直黑屏，OneGSI 会自动返回 One UI。返回后请分享会话日志。</string>
     <string name="profile_note_profile_fold4_issues_title">Fold4 已知问题</string>
     <string name="profile_note_profile_fold4_issues_detail">OxygenOS 16 可在 Galaxy Z Fold4 上启动，但存在以下已知限制：相机不可用、外屏较暗且亮度固定、机身发热明显。</string>
     <string name="profile_note_profile_tablet_title">Galaxy Tab 首次适配</string>
-    <string name="profile_note_profile_tablet_detail">OneOS 刚刚开始支持 Galaxy Tab（测试阶段），平板版 ColorOS 17 尚未在实机上成功运行过。屏幕、声音、S Pen 或键盘保护套可能无法正常工作；若一直黑屏，OneOS 会自动返回 One UI。返回后请分享会话日志。</string>
+    <string name="profile_note_profile_tablet_detail">OneGSI 刚刚开始支持 Galaxy Tab（测试阶段），平板版 ColorOS 17 尚未在实机上成功运行过。屏幕、声音、S Pen 或键盘保护套可能无法正常工作；若一直黑屏，OneGSI 会自动返回 One UI。返回后请分享会话日志。</string>
     <string name="profile_note_expect_no_start_ack">我已了解 %1$s 在本机上大概率无法启动，并会在返回后分享会话日志</string>
 </resources>

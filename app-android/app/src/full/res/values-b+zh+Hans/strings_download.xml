@@ -6,19 +6,19 @@
     <string name="setup_steps_header">步骤</string>
     <string name="setup_now_sub">正在配置 %1$s · 第 %2$d / %3$d 步 · %4$s</string>
     <string name="setup_now_sub_update">正在更新 %1$s · 第 %2$d / %3$d 步 · %4$s</string>
-    <string name="systems_download_in_app">在 OneOS 内下载（推荐）</string>
+    <string name="systems_download_in_app">在 OneGSI 内下载（推荐）</string>
     <string name="systems_open_in_browser">在浏览器中打开：</string>
     <string name="systems_browser_sourceforge">在浏览器中打开 SourceForge（支持断点续传）</string>
     <string name="systems_browser_drive">在浏览器中打开 Google Drive 文件夹</string>
     <string name="systems_browser_gofile">在浏览器中打开 gofile 文件夹</string>
     <string name="settings_download_source_title">下载源</string>
-    <string name="settings_download_source_summary">系统镜像和 OneOS 文件的下载来源。若所选源失败，将自动尝试其他来源。</string>
+    <string name="settings_download_source_summary">系统镜像和 OneGSI 文件的下载来源。若所选源失败，将自动尝试其他来源。</string>
     <string name="settings_download_source_dialog">下载源</string>
     <string-array name="settings_download_source_entries">
         <item>自动（最快）</item>
         <item>Hugging Face</item>
         <item>SourceForge</item>
-        <item>GitHub（仅 OneOS 文件）</item>
+        <item>GitHub（仅 OneGSI 文件）</item>
     </string-array>
     <string-array name="settings_download_source_values">
         <item>auto</item>

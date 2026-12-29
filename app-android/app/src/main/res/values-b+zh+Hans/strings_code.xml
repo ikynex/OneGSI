@@ -51,7 +51,7 @@
     <string name="device_session_needs">"运行常规 %1$s 镜像的会话大约需要 "</string>
     <string name="device_charging">，正在充电</string>
     <string name="device_not_charging">，未在充电</string>
-    <string name="device_bootloader_locked">已锁定（锁定状态也可使用 OneOS，全程不刷写任何分区）</string>
+    <string name="device_bootloader_locked">已锁定（锁定状态也可使用 OneGSI，全程不刷写任何分区）</string>
     <string name="device_bootloader_unlocked">已解锁</string>
     <string name="device_lock_set">已设置（PIN 码、图案或密码）。切换前请先关闭。</string>
     <string name="device_displays_none">未检测到可见屏幕</string>
@@ -65,7 +65,7 @@
     <string name="device_su_not_found">未找到适用于 %1$s 的 su：%2$s</string>
     <string name="device_root_refused">Root 权限被拒绝：%1$s</string>
     <string name="device_check_failed">检测失败：%1$s</string>
-    <string name="device_verdict_ok">未发现阻止本机运行 OneOS 的问题。%1$s</string>
+    <string name="device_verdict_ok">未发现阻止本机运行 OneGSI 的问题。%1$s</string>
     <string name="device_not_reported">未提供</string>
     <string name="device_verdict_warn">请阅读下方的 %1$s。%2$s</string>
     <plurals name="device_warnings_count">

@@ -22,14 +22,14 @@
     <string name="profile_note_profile_vendor_older_title">供應商軟體版本較舊</string>
     <string name="profile_note_profile_vendor_older_detail">本機使用 Vendor API %1$s 與核心 %2$s；其他系統的顯示路徑目前僅在 Vendor API 202504（Snapdragon 8 Elite Gen 5）上成功執行過。</string>
     <string name="profile_note_profile_expect_no_start_title">極有可能無法啟動</string>
-    <string name="profile_note_profile_expect_no_start_detail">本機使用 Vendor API 33（Android 13）與核心 5.15；其他系統目前僅在 Vendor API 202404 及更新版本上成功執行過。若螢幕持續黑畫面，OneOS 會自動返回 One UI；事後請分享工作階段記錄檔。</string>
+    <string name="profile_note_profile_expect_no_start_detail">本機使用 Vendor API 33（Android 13）與核心 5.15；其他系統目前僅在 Vendor API 202404 及更新版本上成功執行過。若螢幕持續黑畫面，OneGSI 會自動返回 One UI；事後請分享工作階段記錄檔。</string>
     <string name="profile_note_profile_exynos_title">Exynos 初期測試</string>
-    <string name="profile_note_profile_exynos_detail">目前僅有少數在 Exynos 手機上執行的測試工作階段。螢幕、通話、Wi-Fi 或音效可能無法正常運作；若螢幕持續黑畫面，OneOS 會自動返回 One UI。事後請分享工作階段記錄檔。</string>
+    <string name="profile_note_profile_exynos_detail">目前僅有少數在 Exynos 手機上執行的測試工作階段。螢幕、通話、Wi-Fi 或音效可能無法正常運作；若螢幕持續黑畫面，OneGSI 會自動返回 One UI。事後請分享工作階段記錄檔。</string>
     <string name="profile_note_profile_mediatek_title">MediaTek 初期測試</string>
-    <string name="profile_note_profile_mediatek_detail">MediaTek 手機先前尚未執行過 OneOS。螢幕、亮度、通話、Wi-Fi 或音效可能無法正常運作；若螢幕持續黑畫面，OneOS 會自動返回 One UI。事後請分享工作階段記錄檔。</string>
+    <string name="profile_note_profile_mediatek_detail">MediaTek 手機先前尚未執行過 OneGSI。螢幕、亮度、通話、Wi-Fi 或音效可能無法正常運作；若螢幕持續黑畫面，OneGSI 會自動返回 One UI。事後請分享工作階段記錄檔。</string>
     <string name="profile_note_profile_fold4_issues_title">Fold4 已知問題</string>
     <string name="profile_note_profile_fold4_issues_detail">OxygenOS 16 可在 Galaxy Z Fold4 上啟動，但有以下已知限制：相機無法運作、封面螢幕偏暗且亮度固定，以及手機較容易發熱。</string>
     <string name="profile_note_profile_tablet_title">Galaxy Tab 初期測試</string>
-    <string name="profile_note_profile_tablet_detail">OneOS 剛開始支援 Galaxy Tab（測試中）：平板版 ColorOS 17 尚未在此裝置上執行過。螢幕、音效、S Pen 或鍵盤保護套可能無法正常運作；若螢幕持續黑畫面，OneOS 會自動返回 One UI。事後請分享工作階段記錄檔。</string>
+    <string name="profile_note_profile_tablet_detail">OneGSI 剛開始支援 Galaxy Tab（測試中）：平板版 ColorOS 17 尚未在此裝置上執行過。螢幕、音效、S Pen 或鍵盤保護套可能無法正常運作；若螢幕持續黑畫面，OneGSI 會自動返回 One UI。事後請分享工作階段記錄檔。</string>
     <string name="profile_note_expect_no_start_ack">我了解 %1$s 在本機上極有可能無法啟動，且我會在結束後分享工作階段記錄檔</string>
 </resources>

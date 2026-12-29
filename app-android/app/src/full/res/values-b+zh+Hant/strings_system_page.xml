@@ -12,7 +12,7 @@
     <string name="system_page_patches">修補程式</string>
     <string name="system_page_root">Root 與模組</string>
     <string name="system_page_help">說明</string>
-    <string name="system_page_report_line">將記錄檔與問題狀況傳送給 OneOS 團隊</string>
+    <string name="system_page_report_line">將記錄檔與問題狀況傳送給 OneGSI 團隊</string>
     <string name="system_page_patch_updates">修補更新</string>
     <string name="system_page_guest_root">客體 Root</string>
     <string name="system_page_reading">讀取中…</string>

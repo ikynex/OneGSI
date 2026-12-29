@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-    <string name="home_overline">OneOS</string>
+    <string name="home_overline">OneGSI</string>
     <string name="home_line_ready">可立即切換 · Android %1$s</string>
     <string name="home_line_kept">已保留其中的應用程式與資料</string>
     <string name="home_line_setup_time">設定約需 15 分鐘</string>
@@ -53,7 +53,7 @@
     <string name="home_welcome_logs">已收集記錄檔，並移除號碼、Wi-Fi 名稱與帳號等個人資料。</string>
     <string name="home_how_keys">音量鍵</string>
     <string name="home_how_app">返回 One UI</string>
-    <string name="home_how_auto">由 OneOS 自動返回</string>
+    <string name="home_how_auto">由 OneGSI 自動返回</string>
     <string name="home_how_restart">強制重新啟動</string>
     <string name="home_how_off">手機已關機</string>
     <string name="home_how_none">未離開 One UI</string>
@@ -64,7 +64,7 @@
     <string name="home_sheet_ways_three">三種返回 One UI 的方式</string>
     <string name="home_sheet_ways_two">兩種返回 One UI 的方式</string>
     <string name="home_sheet_back_app">輕觸「返回 One UI」</string>
-    <string name="home_sheet_back_app_line">透過 %1$s 內的 OneOS 應用程式或其快速設定圖塊</string>
+    <string name="home_sheet_back_app_line">透過 %1$s 內的 OneGSI 應用程式或其快速設定圖塊</string>
     <string name="home_sheet_back_keys">同時按住音量上鍵 + 音量下鍵</string>
     <string name="home_sheet_back_keys_line">同時按住 3 秒</string>
     <string name="home_sheet_back_stuck">卡在開機標誌畫面嗎？</string>
@@ -73,24 +73,24 @@
     <string name="home_other_since">自 %1$s 起保留</string>
     <string name="home_other_kept">包含應用程式與資料</string>
     <string name="home_other_getting_ready">正在準備 %1$s…</string>
-    <string name="home_other_getting_ready_line">正在還原系統。若其 OneOS 檔案版本較舊，接下來會一併更新。</string>
+    <string name="home_other_getting_ready_line">正在還原系統。若其 OneGSI 檔案版本較舊，接下來會一併更新。</string>
     <string name="home_other_confirm_title">要切換至 %1$s 嗎？</string>
-    <string name="home_other_confirm_message">將還原 %1$s 與其中的應用程式及資料，同時也會以相同方式保留 %2$s，方便您日後從這裡切換回去。若其 OneOS 檔案版本比目前的應用程式舊，OneOS 會先進行更新（約需 2 分鐘），之後就會照常開啟切換畫面。</string>
+    <string name="home_other_confirm_message">將還原 %1$s 與其中的應用程式及資料，同時也會以相同方式保留 %2$s，方便您日後從這裡切換回去。若其 OneGSI 檔案版本比目前的應用程式舊，OneGSI 會先進行更新（約需 2 分鐘），之後就會照常開啟切換畫面。</string>
     <string name="home_other_current_unknown">目前已設定的系統</string>
     <string name="home_other_confirm_go">開始準備</string>
     <string name="home_other_failed">無法還原</string>
-    <string name="home_update_title">將 OneOS 更新至 %1$s</string>
+    <string name="home_update_title">將 OneGSI 更新至 %1$s</string>
     <string name="home_update_downloading">正在下載… %1$d%%</string>
-    <string name="home_update_confirm">目前的 OneOS %1$s 將下載 %3$d MB，並透過 Root 安裝 %2$s；若未啟用 Root，則改由 Android 安裝程式安裝（須在安裝程式中確認）。安裝期間應用程式會關閉並重新開啟。更新完成後請重新設定您的系統，僅會下載有變更的檔案。</string>
+    <string name="home_update_confirm">目前的 OneGSI %1$s 將下載 %3$d MB，並透過 Root 安裝 %2$s；若未啟用 Root，則改由 Android 安裝程式安裝（須在安裝程式中確認）。安裝期間應用程式會關閉並重新開啟。更新完成後請重新設定您的系統，僅會下載有變更的檔案。</string>
     <string name="home_update_run">更新</string>
-    <string name="home_app_update_title">已有 OneOS %1$s 更新</string>
+    <string name="home_app_update_title">已有 OneGSI %1$s 更新</string>
     <string name="home_app_update_for_system">%1$s 有可用更新</string>
     <string name="home_app_update_your_phone">（適用於您的 %1$s）</string>
-    <string name="home_app_update_line_system">OneOS %1$s 更新了 %2$s%3$s 的相關支援。請先更新應用程式，再重新設定系統，僅會下載有變更的檔案。</string>
-    <string name="home_app_update_line_notes">OneOS %1$s：%2$s</string>
-    <string name="home_app_update_line">推出新版 OneOS，您現有的系統與設定皆會原樣保留。</string>
+    <string name="home_app_update_line_system">OneGSI %1$s 更新了 %2$s%3$s 的相關支援。請先更新應用程式，再重新設定系統，僅會下載有變更的檔案。</string>
+    <string name="home_app_update_line_notes">OneGSI %1$s：%2$s</string>
+    <string name="home_app_update_line">推出新版 OneGSI，您現有的系統與設定皆會原樣保留。</string>
     <string name="home_app_update_installing">正在安裝…</string>
-    <string name="systems_update_banner_title">已有 OneOS %1$s 更新</string>
+    <string name="systems_update_banner_title">已有 OneGSI %1$s 更新</string>
     <string name="systems_update_banner_for">修正了 %1$s 的問題。輕觸「更新」，僅會下載有變更的檔案。</string>
     <string name="systems_update_banner_default">輕觸「更新」即可安裝，您現有的系統與設定皆會原樣保留。</string>
     <string name="systems_update_banner_failed">更新未能安裝，輕觸查看原因。</string>

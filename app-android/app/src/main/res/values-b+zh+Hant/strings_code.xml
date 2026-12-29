@@ -51,7 +51,7 @@
     <string name="device_session_needs">"執行一般 %1$s 映像檔的工作階段大約需要 "</string>
     <string name="device_charging">，充電中</string>
     <string name="device_not_charging">，未充電</string>
-    <string name="device_bootloader_locked">已鎖定（OneOS 可在鎖定狀態下運作，不會刷寫任何檔案）</string>
+    <string name="device_bootloader_locked">已鎖定（OneGSI 可在鎖定狀態下運作，不會刷寫任何檔案）</string>
     <string name="device_bootloader_unlocked">已解鎖</string>
     <string name="device_lock_set">已設定（PIN 碼、圖形或密碼）。切換系統前請先移除。</string>
     <string name="device_displays_none">未偵測到螢幕</string>
@@ -65,7 +65,7 @@
     <string name="device_su_not_found">找不到供 %1$s 使用的 su：%2$s</string>
     <string name="device_root_refused">Root 權限遭拒：%1$s</string>
     <string name="device_check_failed">檢查失敗：%1$s</string>
-    <string name="device_verdict_ok">未發現會阻擋本機執行 OneOS 的項目。%1$s</string>
+    <string name="device_verdict_ok">未發現會阻擋本機執行 OneGSI 的項目。%1$s</string>
     <string name="device_not_reported">未回報</string>
     <string name="device_verdict_warn">請先閱讀下方的 %1$s。%2$s</string>
     <plurals name="device_warnings_count">

@@ -6,19 +6,19 @@
     <string name="setup_steps_header">Adımlar</string>
     <string name="setup_now_sub">%1$s kuruluyor · %2$d / %3$d. adım · %4$s</string>
     <string name="setup_now_sub_update">%1$s güncelleniyor · %2$d / %3$d. adım · %4$s</string>
-    <string name="systems_download_in_app">OneOS üzerinden indir (önerilen)</string>
+    <string name="systems_download_in_app">OneGSI üzerinden indir (önerilen)</string>
     <string name="systems_open_in_browser">Tarayıcıda aç:</string>
     <string name="systems_browser_sourceforge">Tarayıcıda SourceForge (kaldığı yerden devam edilebilir)</string>
     <string name="systems_browser_drive">Tarayıcıda Google Drive klasörü</string>
     <string name="systems_browser_gofile">Tarayıcıda gofile klasörü</string>
     <string name="settings_download_source_title">İndirme kaynağı</string>
-    <string name="settings_download_source_summary">Sistem imajlarının ve OneOS dosyalarının indirileceği kaynak. İndirme başarısız olursa diğer kaynaklar denenir.</string>
+    <string name="settings_download_source_summary">Sistem imajlarının ve OneGSI dosyalarının indirileceği kaynak. İndirme başarısız olursa diğer kaynaklar denenir.</string>
     <string name="settings_download_source_dialog">İndirme kaynağı</string>
     <string-array name="settings_download_source_entries">
         <item>Otomatik (en hızlı)</item>
         <item>Hugging Face</item>
         <item>SourceForge</item>
-        <item>GitHub (yalnızca OneOS dosyaları)</item>
+        <item>GitHub (yalnızca OneGSI dosyaları)</item>
     </string-array>
     <string-array name="settings_download_source_values">
         <item>auto</item>

@@ -9,7 +9,7 @@
     <string name="setup_preview_boot_message">Bu işlem yalnızca onay ekranının önizlemesini gösterir. One UI çalışmaya devam eder ve hiçbir Root komutu yürütülmez.</string>
     <string name="setup_preview_finish">Önizlemeyi bitir</string>
     <string name="setup_preview_complete">Önizleme tamamlandı</string>
-    <string name="setup_preview_busy">Kurulum önizlemesini başlatmadan önce devam eden OneOS işleminin tamamlanmasını bekleyin.</string>
+    <string name="setup_preview_busy">Kurulum önizlemesini başlatmadan önce devam eden OneGSI işleminin tamamlanmasını bekleyin.</string>
     <string name="setup_preview_cancelled">Önizleme iptal edildi. Hiçbir işletim sistemi dosyası değiştirilmedi.</string>
     <string name="setup_preview_finished">Kurulum önizlemesi tamamlandı. Hiçbir işletim sistemi dosyası değiştirilmedi.</string>
 </resources>

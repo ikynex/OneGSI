@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-    <string name="home_overline">OneOS</string>
+    <string name="home_overline">OneGSI</string>
     <string name="home_line_ready">Geçiş için hazır · Android %1$s</string>
     <string name="home_line_kept">Uygulamalarınız ve verileriniz korunur</string>
     <string name="home_line_setup_time">Kurulum yaklaşık 15 dakika sürer</string>
@@ -54,7 +54,7 @@
     <string name="home_welcome_logs">Günlükler toplandı. Telefon numaraları, Wi-Fi adları ve hesap bilgileri kaldırıldı.</string>
     <string name="home_how_keys">Ses tuşları</string>
     <string name="home_how_app">One UI\'a dön</string>
-    <string name="home_how_auto">OneOS sizi geri döndürdü</string>
+    <string name="home_how_auto">OneGSI sizi geri döndürdü</string>
     <string name="home_how_restart">Zorla yeniden başlatma</string>
     <string name="home_how_off">Telefon kapandı</string>
     <string name="home_how_none">One UI\'dan hiç ayrılmadınız</string>
@@ -65,7 +65,7 @@
     <string name="home_sheet_ways_three">One UI\'a dönmenin üç yolu</string>
     <string name="home_sheet_ways_two">One UI\'a dönmenin iki yolu</string>
     <string name="home_sheet_back_app">One UI\'a Dön seçeneğine dokunun</string>
-    <string name="home_sheet_back_app_line">%1$s içindeki OneOS uygulamasından veya Hızlı Ayarlar kutucuğundan</string>
+    <string name="home_sheet_back_app_line">%1$s içindeki OneGSI uygulamasından veya Hızlı Ayarlar kutucuğundan</string>
     <string name="home_sheet_back_keys">Ses Açma + Ses Kısma tuşlarını basılı tutun</string>
     <string name="home_sheet_back_keys_line">Her iki tuşu birlikte 3 saniye basılı tutun</string>
     <string name="home_sheet_back_stuck">Logoda mı takıldınız?</string>
@@ -74,24 +74,24 @@
     <string name="home_other_since">%1$s tarihinden beri korunuyor</string>
     <string name="home_other_kept">uygulamaları ve verileriyle birlikte</string>
     <string name="home_other_getting_ready">%1$s hazırlanıyor…</string>
-    <string name="home_other_getting_ready_line">Sistem geri yükleniyor. OneOS dosyaları eskiyse bir sonraki adımda güncellenir.</string>
+    <string name="home_other_getting_ready_line">Sistem geri yükleniyor. OneGSI dosyaları eskiyse bir sonraki adımda güncellenir.</string>
     <string name="home_other_confirm_title">%1$s sistemine geçilsin mi?</string>
-    <string name="home_other_confirm_message">%1$s, uygulamaları ve verileriyle birlikte geri yüklenir. %2$s de aynı şekilde korunur, böylece buradan tekrar ona dönebilirsiniz. OneOS dosyaları bu uygulamadakilerden eskiyse önce güncellenir (yaklaşık 2 dakika). Ardından geçiş normal şekilde başlatılır.</string>
+    <string name="home_other_confirm_message">%1$s, uygulamaları ve verileriyle birlikte geri yüklenir. %2$s de aynı şekilde korunur, böylece buradan tekrar ona dönebilirsiniz. OneGSI dosyaları bu uygulamadakilerden eskiyse önce güncellenir (yaklaşık 2 dakika). Ardından geçiş normal şekilde başlatılır.</string>
     <string name="home_other_current_unknown">şu anda kurulu olan sistem</string>
     <string name="home_other_confirm_go">Hazırla</string>
     <string name="home_other_failed">Sistem geri yüklenemedi</string>
-    <string name="home_update_title">OneOS %1$s sürümüne güncelleyin</string>
+    <string name="home_update_title">OneGSI %1$s sürümüne güncelleyin</string>
     <string name="home_update_downloading">İndiriliyor… %1$d%%</string>
-    <string name="home_update_confirm">OneOS %1$s, %3$d MB boyutunda indirilir ve Root açıksa %2$s Root yetkisiyle, kapalıysa Android\'in yükleyicisi üzerinden yüklenir (onayı orada vermeniz gerekir). Uygulama kapanıp yeniden açılır. Ardından sisteminizi yeniden kurun: yalnızca değişen dosyalar indirilir.</string>
+    <string name="home_update_confirm">OneGSI %1$s, %3$d MB boyutunda indirilir ve Root açıksa %2$s Root yetkisiyle, kapalıysa Android\'in yükleyicisi üzerinden yüklenir (onayı orada vermeniz gerekir). Uygulama kapanıp yeniden açılır. Ardından sisteminizi yeniden kurun: yalnızca değişen dosyalar indirilir.</string>
     <string name="home_update_run">Güncelle</string>
-    <string name="home_app_update_title">OneOS %1$s kullanıma hazır</string>
+    <string name="home_app_update_title">OneGSI %1$s kullanıma hazır</string>
     <string name="home_app_update_for_system">%1$s için güncelleme</string>
     <string name="home_app_update_your_phone">%1$s cihazınızda</string>
-    <string name="home_app_update_line_system">OneOS %1$s, %2$s %3$s değişikliklerini içerir. Güncelleyin ve ardından sisteminizi yeniden kurun: yalnızca değişen dosyalar indirilir.</string>
-    <string name="home_app_update_line_notes">OneOS %1$s: %2$s</string>
-    <string name="home_app_update_line">Daha yeni bir OneOS sürümü. Sistemleriniz ve ayarlarınız olduğu gibi kalır.</string>
+    <string name="home_app_update_line_system">OneGSI %1$s, %2$s %3$s değişikliklerini içerir. Güncelleyin ve ardından sisteminizi yeniden kurun: yalnızca değişen dosyalar indirilir.</string>
+    <string name="home_app_update_line_notes">OneGSI %1$s: %2$s</string>
+    <string name="home_app_update_line">Daha yeni bir OneGSI sürümü. Sistemleriniz ve ayarlarınız olduğu gibi kalır.</string>
     <string name="home_app_update_installing">Yükleniyor…</string>
-    <string name="systems_update_banner_title">OneOS %1$s kullanıma hazır</string>
+    <string name="systems_update_banner_title">OneGSI %1$s kullanıma hazır</string>
     <string name="systems_update_banner_for">%1$s sorununu giderir. Güncelle\'ye dokunun: yalnızca değişen dosyalar indirilir.</string>
     <string name="systems_update_banner_default">Yüklemek için Güncelle\'ye dokunun. Sistemleriniz ve ayarlarınız olduğu gibi kalır.</string>
     <string name="systems_update_banner_failed">Güncelleme yüklenemedi. Nedenini görmek için dokunun.</string>

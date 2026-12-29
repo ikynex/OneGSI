@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-    <string name="home_overline">OneOS</string>
+    <string name="home_overline">OneGSI</string>
     <string name="home_line_ready">已准备好切换 · Android %1$s</string>
     <string name="home_line_kept">其中的应用和数据将予以保留</string>
     <string name="home_line_setup_time">配置大约需要 15 分钟</string>
@@ -53,7 +53,7 @@
     <string name="home_welcome_logs">日志已收集，号码、Wi-Fi 名称和账号信息均已清除。</string>
     <string name="home_how_keys">音量键</string>
     <string name="home_how_app">返回 One UI</string>
-    <string name="home_how_auto">OneOS 自动带你返回</string>
+    <string name="home_how_auto">OneGSI 自动带你返回</string>
     <string name="home_how_restart">强制重启</string>
     <string name="home_how_off">手机关机</string>
     <string name="home_how_none">未离开 One UI</string>
@@ -64,7 +64,7 @@
     <string name="home_sheet_ways_three">返回 One UI 的三种方式</string>
     <string name="home_sheet_ways_two">返回 One UI 的两种方式</string>
     <string name="home_sheet_back_app">点击“返回 One UI”</string>
-    <string name="home_sheet_back_app_line">在 %1$s 内的 OneOS 应用中，或使用其快捷设置磁贴</string>
+    <string name="home_sheet_back_app_line">在 %1$s 内的 OneGSI 应用中，或使用其快捷设置磁贴</string>
     <string name="home_sheet_back_keys">按住音量上键 + 音量下键</string>
     <string name="home_sheet_back_keys_line">同时按住两键 3 秒</string>
     <string name="home_sheet_back_stuck">卡在启动画面？</string>
@@ -73,24 +73,24 @@
     <string name="home_other_since">保留自 %1$s</string>
     <string name="home_other_kept">保留其应用和数据</string>
     <string name="home_other_getting_ready">正在准备 %1$s…</string>
-    <string name="home_other_getting_ready_line">正在还原该系统。如果其中的 OneOS 文件版本较旧，稍后会自动更新。</string>
+    <string name="home_other_getting_ready_line">正在还原该系统。如果其中的 OneGSI 文件版本较旧，稍后会自动更新。</string>
     <string name="home_other_confirm_title">切换到 %1$s？</string>
-    <string name="home_other_confirm_message">系统将还原 %1$s 及其应用和数据，同时以相同方式保留 %2$s，方便你日后从此处切回。若其 OneOS 文件旧于当前应用，OneOS 会先自动更新这些文件（约 2 分钟），随后正常打开切换界面。</string>
+    <string name="home_other_confirm_message">系统将还原 %1$s 及其应用和数据，同时以相同方式保留 %2$s，方便你日后从此处切回。若其 OneGSI 文件旧于当前应用，OneGSI 会先自动更新这些文件（约 2 分钟），随后正常打开切换界面。</string>
     <string name="home_other_current_unknown">当前已配置的系统</string>
     <string name="home_other_confirm_go">开始准备</string>
     <string name="home_other_failed">无法还原该系统</string>
-    <string name="home_update_title">将 OneOS 更新至 %1$s</string>
+    <string name="home_update_title">将 OneGSI 更新至 %1$s</string>
     <string name="home_update_downloading">正在下载… %1$d%%</string>
-    <string name="home_update_confirm">当前 OneOS %1$s 将下载 %3$d MB 并通过 Root 安装 %2$s；若未启用 Root，则调用 Android 安装程序进行安装（需在安装界面确认）。安装期间应用会关闭并重新打开。更新后请重新配置你的系统：仅会下载有变动的文件。</string>
+    <string name="home_update_confirm">当前 OneGSI %1$s 将下载 %3$d MB 并通过 Root 安装 %2$s；若未启用 Root，则调用 Android 安装程序进行安装（需在安装界面确认）。安装期间应用会关闭并重新打开。更新后请重新配置你的系统：仅会下载有变动的文件。</string>
     <string name="home_update_run">更新</string>
-    <string name="home_app_update_title">OneOS %1$s 更新可用</string>
+    <string name="home_app_update_title">OneGSI %1$s 更新可用</string>
     <string name="home_app_update_for_system">%1$s 更新可用</string>
     <string name="home_app_update_your_phone">（适用于你的 %1$s）</string>
-    <string name="home_app_update_line_system">OneOS %1$s 更新了 %2$s%3$s。更新后请重新配置：仅需下载有变动的文件。</string>
-    <string name="home_app_update_line_notes">OneOS %1$s：%2$s</string>
-    <string name="home_app_update_line">发现新版 OneOS。你已配置的系统和设置将保持不变。</string>
+    <string name="home_app_update_line_system">OneGSI %1$s 更新了 %2$s%3$s。更新后请重新配置：仅需下载有变动的文件。</string>
+    <string name="home_app_update_line_notes">OneGSI %1$s：%2$s</string>
+    <string name="home_app_update_line">发现新版 OneGSI。你已配置的系统和设置将保持不变。</string>
     <string name="home_app_update_installing">正在安装…</string>
-    <string name="systems_update_banner_title">OneOS %1$s 更新可用</string>
+    <string name="systems_update_banner_title">OneGSI %1$s 更新可用</string>
     <string name="systems_update_banner_for">修复了 %1$s 相关问题。点击“更新”：仅下载有变动的文件。</string>
     <string name="systems_update_banner_default">点击“更新”即可安装，你已配置的系统和设置将保持不变。</string>
     <string name="systems_update_banner_failed">更新未能安装，点击查看原因。</string>
