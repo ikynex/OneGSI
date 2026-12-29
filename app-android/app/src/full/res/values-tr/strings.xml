@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-    <string name="app_name">OneOS.img</string>
+    <string name="app_name">OneGSI</string>
     <string name="before_link_summary">Neler bozulabilir, yedekler ve ekran kilidi</string>
-    <string name="before_experimental_title">OneOS deneyseldir</string>
+    <string name="before_experimental_title">OneGSI deneyseldir</string>
     <string name="before_backup_title">Önce yedek alın</string>
     <string name="before_backup_summary">Önce hesaplarınızı ve verilerinizi yedekleyin: Samsung Cloud, Google, Smart Switch.</string>
     <string name="before_lock_title">Ekran kilidini kaldırın</string>
@@ -10,7 +10,7 @@
     <string name="before_tested_title">Tek bir telefonda test edildi</string>
     <string name="before_ack">Yedek aldım ve ekran kilidimi kaldırdım</string>
     <string name="home_subtitle">One UI yanında başka bir sistem</string>
-    <string name="home_about_title">OneOS Hakkında</string>
+    <string name="home_about_title">OneGSI Hakkında</string>
     <string name="home_checking">Telefonunuz kontrol ediliyor…</string>
     <string name="home_choose">Bir sistem seçin</string>
     <string name="home_system_ready">%1$s hazır</string>
@@ -20,20 +20,20 @@
     <string name="home_setting_up_start">%1$s kuruluyor</string>
     <string name="home_eta">Yaklaşık %1$d dk kaldı</string>
     <string name="home_eta_wait">Süre tahmin ediliyor…</string>
-    <string name="home_setup_keep_open">OneOS\'u açık ve telefonunuzu şarja takılı tutun.</string>
+    <string name="home_setup_keep_open">OneGSI\'u açık ve telefonunuzu şarja takılı tutun.</string>
     <string name="home_switching">%1$s hazırlanıyor…</string>
     <string name="home_closing">One UI kapanıyor…</string>
     <string name="home_restoring">One UI ayarları geri yükleniyor…</string>
     <string name="home_welcome">Tekrar hoş geldiniz</string>
     <string name="home_welcome_line_short">%1$s</string>
     <string name="home_minutes">%1$d dk</string>
-    <string name="home_send_report">OneOS ekibine rapor gönder</string>
+    <string name="home_send_report">OneGSI ekibine rapor gönder</string>
     <string name="home_send_report_summary">Kişisel bilgiler önce kaldırılır: numaralar, Wi-Fi adları, hesaplar.</string>
     <string name="home_dismiss">Kapat</string>
     <string name="home_details">Ayrıntılar</string>
     <string name="home_details_all">Tüm kontroller</string>
     <string name="menu_how">Başlamadan önce</string>
-    <string name="menu_about">OneOS Hakkında</string>
+    <string name="menu_about">OneGSI Hakkında</string>
     <string name="image_choice_title">%1$s imajı</string>
     <string name="image_pick_title">İndirilen dosyayı seçin</string>
     <string name="image_picked_unnamed">Seçilen dosya</string>
@@ -67,7 +67,7 @@
     <string name="switch_starting">Başlatılıyor…</string>
     <string name="switch_launched">Başlatıldı</string>
     <string name="switch_not_started">Başlatılmadı</string>
-    <string name="switch_dry_dialog_message">Root %1$s sistemini kurup kontrol ederken One UI yaklaşık bir dakikalığına kapanır. Ardından One UI genellikle yeniden başlatmaya gerek kalmadan geri gelir. OneOS, One UI ile birlikte kapanır.</string>
+    <string name="switch_dry_dialog_message">Root %1$s sistemini kurup kontrol ederken One UI yaklaşık bir dakikalığına kapanır. Ardından One UI genellikle yeniden başlatmaya gerek kalmadan geri gelir. OneGSI, One UI ile birlikte kapanır.</string>
     <string name="switch_go_dialog_title">Şimdi %1$s sistemine geçilsin mi?</string>
     <string name="last_title">Son oturum</string>
     <string name="last_id">Oturum %1$s</string>
@@ -79,7 +79,7 @@
     <string name="last_restore_title">One UI ayarlarını geri yükle</string>
     <string name="last_restore_run">Geri yükle</string>
     <string name="last_forget_title">Bu oturumla işim bitti</string>
-    <string name="about_title">OneOS Hakkında</string>
+    <string name="about_title">OneGSI Hakkında</string>
     <string name="confirm_switch_title">%1$s sistemine geçilsin mi?</string>
     <string name="confirm_switch_msg">One UI kapanır ve %1$s yaklaşık bir dakika içinde başlar. One UI uygulamalarınız ve dosyalarınız olduğu gibi kalır.</string>
     <string name="confirm_back_title">Geri dönmek için</string>
@@ -96,14 +96,14 @@
     <string name="confirm_switch_go">Geçiş yap</string>
     <string name="confirm_refused_tail">Hiçbir şey değişmedi. One UI çalışmaya devam ediyor.</string>
     <string name="confirm_setup_title">%1$s kurulsun mı?</string>
-    <string name="confirm_setup_file">İndirdiğiniz dosyayı kullanır ve yaklaşık 15 dakika sürer. %1$s içindeki uygulamalarınız ve verileriniz korunur. OneOS\'u açık ve telefonunuzu şarja takılı tutun.</string>
+    <string name="confirm_setup_file">İndirdiğiniz dosyayı kullanır ve yaklaşık 15 dakika sürer. %1$s içindeki uygulamalarınız ve verileriniz korunur. OneGSI\'u açık ve telefonunuzu şarja takılı tutun.</string>
     <string name="confirm_setup_go">Kur</string>
-    <string name="confirm_new_setup_msg">Yaklaşık %1$s alan kullanır ve yaklaşık 15 dakika sürer. OneOS\'u açık ve telefonunuzu şarja takılı tutun. Bu sırada One UI çalışmaya devam eder.</string>
+    <string name="confirm_new_setup_msg">Yaklaşık %1$s alan kullanır ve yaklaşık 15 dakika sürer. OneGSI\'u açık ve telefonunuzu şarja takılı tutun. Bu sırada One UI çalışmaya devam eder.</string>
     <string name="confirm_setup_keep_data">%1$s uygulamalarınız ve verileriniz korunur.</string>
     <string name="confirm_setup_aside">%1$s uygulamalarınız ve verileriniz eski bir kopya olarak saklanır. Daha sonra Ayarlar › Alan aç bölümünden silebilirsiniz.</string>
     <string name="confirm_setup_aside_unknown">Şu anda kurulu olanlar eski bir kopya olarak saklanır. Daha sonra Ayarlar › Alan aç bölümünden silebilirsiniz.</string>
     <string name="confirm_choose_download">%1$s indirmesini seçin</string>
-    <string name="fix_open_root_app">Root uygulamanızı açın ve OneOS\'a izin verin.</string>
+    <string name="fix_open_root_app">Root uygulamanızı açın ve OneGSI\'a izin verin.</string>
     <string name="fix_no_app">Bunu açabilecek uygulama bulunamadı</string>
     <string name="environment_what_stops">Geçişi ne durduruyor</string>
 </resources>

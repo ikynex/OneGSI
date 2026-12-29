@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-    <string name="app_name">OneOS</string>
+    <string name="app_name">OneGSI</string>
     <string name="title_in">正在使用 %1$s</string>
     <string name="title_in_other">正在使用另一套系统</string>
-    <string name="body">通过 OneOS 运行。One UI 保持原样，随时可以返回。</string>
+    <string name="body">通过 OneGSI 运行。One UI 保持原样，随时可以返回。</string>
     <string name="back">返回 One UI</string>
     <string name="back_caption">约 1 分钟即可返回 One UI，通常无需重启。当前系统中打开的应用将会关闭，请先保存未完成的内容。</string>
     <string name="confirm_title">返回 One UI</string>
     <string name="confirm_message">立即返回 One UI？应用中未保存的内容将会丢失。</string>
     <string name="confirm_return">返回</string>
     <string name="status_returning">正在返回 One UI…</string>
-    <string name="status_taken">OneOS 正在关闭当前系统。One UI 将在几分钟内恢复，期间无需进行任何操作。</string>
-    <string name="status_no_answer">OneOS 暂未响应。如果 1 分钟内没有反应，请同时按住音量上键和音量下键 3 秒。</string>
-    <string name="status_failed">无法请求 OneOS 返回（%1$s）。请同时按住音量上键和音量下键 3 秒。</string>
+    <string name="status_taken">OneGSI 正在关闭当前系统。One UI 将在几分钟内恢复，期间无需进行任何操作。</string>
+    <string name="status_no_answer">OneGSI 暂未响应。如果 1 分钟内没有反应，请同时按住音量上键和音量下键 3 秒。</string>
+    <string name="status_failed">无法请求 OneGSI 返回（%1$s）。请同时按住音量上键和音量下键 3 秒。</string>
     <string name="ways_title">其他返回方式</string>
     <string name="way_tile_title">快捷设置磁贴</string>
     <string name="way_tile_summary">在任意界面返回 One UI</string>
@@ -23,9 +23,9 @@
     <string name="way_keys_title">音量上键 + 音量下键</string>
     <string name="way_keys_summary">同时按住 3 秒</string>
     <string name="checklist_open">体验如何？</string>
-    <string name="checklist_open_caption">体验过程中勾选各项是否正常。返回 One UI 后，OneOS 会将其随日志一并发送。</string>
+    <string name="checklist_open_caption">体验过程中勾选各项是否正常。返回 One UI 后，OneGSI 会将其随日志一并发送。</string>
     <string name="checklist_title">体验如何？</string>
-    <string name="checklist_intro">体验时勾选正常或存在问题的项目。当前不会发送任何内容：返回 One UI 后，OneOS 会弹出“欢迎回来”页面，在那里点击“向 OneOS 团队发送报告”（或前往“设置 › 上次会话”）即可，你的勾选结果会自动填入。</string>
+    <string name="checklist_intro">体验时勾选正常或存在问题的项目。当前不会发送任何内容：返回 One UI 后，OneGSI 会弹出“欢迎回来”页面，在那里点击“向 OneGSI 团队发送报告”（或前往“设置 › 上次会话”）即可，你的勾选结果会自动填入。</string>
     <string name="checklist_note">给团队的备注</string>
     <string name="checklist_note_hint">选填：简述遇到的情况</string>
     <string name="checklist_saved">已自动保存。</string>
@@ -49,11 +49,11 @@
     <string name="bring_entry_summary">复制你在 One UI 上使用的应用并保留登录状态</string>
     <string name="bring_title">从 One UI 迁移应用</string>
     <string name="bring_intro">点击应用即可连同登录状态一起从 One UI 复制过来。One UI 中的原应用不会被修改。</string>
-    <string name="bring_no_catalog">请从 One UI 上的 OneOS 应用启动本系统，以便在此查看可迁移的应用。</string>
-    <string name="bring_none">OneOS 从 One UI 提供的应用均已安装在此系统中。</string>
+    <string name="bring_no_catalog">请从 One UI 上的 OneGSI 应用启动本系统，以便在此查看可迁移的应用。</string>
+    <string name="bring_none">OneGSI 从 One UI 提供的应用均已安装在此系统中。</string>
     <string name="bring_not_writable">当前系统暂时无法接收请求：/data/oneos_bring_requests 不可写。</string>
     <string name="bring_reading">正在读取应用列表…</string>
-    <string name="bring_sent">已请求 OneOS 进行复制…</string>
+    <string name="bring_sent">已请求 OneGSI 进行复制…</string>
     <string name="bring_copying">正在从 One UI 复制…</string>
     <string name="bring_installing">正在安装…</string>
     <string name="bring_ready">已就绪</string>
@@ -61,7 +61,7 @@
     <string name="bring_failed_tap">失败：%1$s。点击重试。</string>
     <string name="bring_open">打开</string>
     <string name="tile_label">返回 One UI</string>
-    <string name="tile_subtitle">OneOS</string>
+    <string name="tile_subtitle">OneGSI</string>
     <string name="logs_title">日志</string>
     <string name="anim_title">性能</string>
     <string name="anim_light_title">轻量动效</string>
@@ -81,7 +81,7 @@
     <string name="sound_card_summary">Dolby Atmos：%1$s · %2$s</string>
     <string name="sound_off">关闭</string>
     <string name="sound_engine_title">音频处理</string>
-    <string name="sound_engine_standby">由 OneOS 的 Samsung 音频管线管理</string>
+    <string name="sound_engine_standby">由 OneGSI 的 Samsung 音频管线管理</string>
     <string name="sound_engine_inactive">音效已关闭</string>
     <string name="sound_engine_dolby">Dolby Atmos</string>
     <string name="sound_engine_soundalive">SoundAlive EQ</string>

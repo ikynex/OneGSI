@@ -1,18 +1,18 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <resources>
-    <string name="app_name">OneOS</string>
+    <string name="app_name">OneGSI</string>
     <string name="title_in">您目前位於 %1$s</string>
     <string name="title_in_other">您目前位於另一套系統</string>
-    <string name="body">透過 OneOS 啟動。One UI 維持不變，隨時等您返回。</string>
+    <string name="body">透過 OneGSI 啟動。One UI 維持不變，隨時等您返回。</string>
     <string name="back">返回 One UI</string>
     <string name="back_caption">約 1 分鐘即可回到 One UI，通常不需要重新啟動。目前在此系統開啟的應用程式將會關閉，請先儲存您的進度。</string>
     <string name="confirm_title">返回 One UI</string>
     <string name="confirm_message">要立即返回 One UI 嗎？應用程式中未儲存的進度將會遺失。</string>
     <string name="confirm_return">返回</string>
     <string name="status_returning">正在返回 One UI…</string>
-    <string name="status_taken">OneOS 正在關閉此系統。幾分鐘內就會返回 One UI，不需要按任何按鍵。</string>
-    <string name="status_no_answer">OneOS 尚未回應。若 1 分鐘內沒有任何動靜，請同時按住音量上鍵 + 音量下鍵 3 秒。</string>
-    <string name="status_failed">無法要求 OneOS 返回（%1$s）。請同時按住音量上鍵 + 音量下鍵 3 秒。</string>
+    <string name="status_taken">OneGSI 正在關閉此系統。幾分鐘內就會返回 One UI，不需要按任何按鍵。</string>
+    <string name="status_no_answer">OneGSI 尚未回應。若 1 分鐘內沒有任何動靜，請同時按住音量上鍵 + 音量下鍵 3 秒。</string>
+    <string name="status_failed">無法要求 OneGSI 返回（%1$s）。請同時按住音量上鍵 + 音量下鍵 3 秒。</string>
     <string name="ways_title">其他返回方式</string>
     <string name="way_tile_title">快速設定圖塊</string>
     <string name="way_tile_summary">從任何畫面返回 One UI</string>
@@ -23,9 +23,9 @@
     <string name="way_keys_title">音量上鍵 + 音量下鍵</string>
     <string name="way_keys_summary">同時按住兩鍵 3 秒</string>
     <string name="checklist_open">體驗如何？</string>
-    <string name="checklist_open_caption">試用時可勾選運作正常的項目。返回 One UI 後，OneOS 會將結果連同記錄檔一併傳送。</string>
+    <string name="checklist_open_caption">試用時可勾選運作正常的項目。返回 One UI 後，OneGSI 會將結果連同記錄檔一併傳送。</string>
     <string name="checklist_title">體驗如何？</string>
-    <string name="checklist_intro">試用時請勾選正常運作與遇到問題的項目。此處不會直接傳送任何內容；返回 One UI 後，OneOS 會顯示「歡迎回來」畫面，請在該畫面輕觸「傳送報告給 OneOS 團隊」（或前往「設定 › 上次工作階段」），系統會自動帶入您的填寫結果。</string>
+    <string name="checklist_intro">試用時請勾選正常運作與遇到問題的項目。此處不會直接傳送任何內容；返回 One UI 後，OneGSI 會顯示「歡迎回來」畫面，請在該畫面輕觸「傳送報告給 OneGSI 團隊」（或前往「設定 › 上次工作階段」），系統會自動帶入您的填寫結果。</string>
     <string name="checklist_note">給團隊的備註</string>
     <string name="checklist_note_hint">選填：簡短說明發生的狀況</string>
     <string name="checklist_saved">填寫時會自動儲存。</string>
@@ -49,11 +49,11 @@
     <string name="bring_entry_summary">複製您在 One UI 使用的應用程式，並保留登入狀態</string>
     <string name="bring_title">從 One UI 移轉應用程式</string>
     <string name="bring_intro">輕觸應用程式，即可將它連同登入狀態一起從 One UI 複製過來。這不會影響 One UI。</string>
-    <string name="bring_no_catalog">請從 One UI 中的 OneOS 應用程式啟動此系統，才能在這裡檢視您的應用程式。</string>
-    <string name="bring_none">OneOS 從 One UI 提供的所有應用程式都已安裝於此系統。</string>
+    <string name="bring_no_catalog">請從 One UI 中的 OneGSI 應用程式啟動此系統，才能在這裡檢視您的應用程式。</string>
+    <string name="bring_none">OneGSI 從 One UI 提供的所有應用程式都已安裝於此系統。</string>
     <string name="bring_not_writable">此系統目前無法接收要求：無法寫入 /data/oneos_bring_requests。</string>
     <string name="bring_reading">正在讀取應用程式清單…</string>
-    <string name="bring_sent">已要求 OneOS 進行複製…</string>
+    <string name="bring_sent">已要求 OneGSI 進行複製…</string>
     <string name="bring_copying">正在從 One UI 複製…</string>
     <string name="bring_installing">正在安裝…</string>
     <string name="bring_ready">已就緒</string>
@@ -61,7 +61,7 @@
     <string name="bring_failed_tap">失敗：%1$s。輕觸即可重試。</string>
     <string name="bring_open">開啟</string>
     <string name="tile_label">返回 One UI</string>
-    <string name="tile_subtitle">OneOS</string>
+    <string name="tile_subtitle">OneGSI</string>
     <string name="logs_title">記錄檔</string>
     <string name="anim_title">效能</string>
     <string name="anim_light_title">輕量化動畫</string>
@@ -81,7 +81,7 @@
     <string name="sound_card_summary">Dolby Atmos：%1$s · %2$s</string>
     <string name="sound_off">關閉</string>
     <string name="sound_engine_title">音訊處理</string>
-    <string name="sound_engine_standby">由 OneOS Samsung 音訊處理管線管理</string>
+    <string name="sound_engine_standby">由 OneGSI Samsung 音訊處理管線管理</string>
     <string name="sound_engine_inactive">已關閉音效</string>
     <string name="sound_engine_dolby">Dolby Atmos</string>
     <string name="sound_engine_soundalive">SoundAlive EQ</string>

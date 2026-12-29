@@ -1,4 +1,4 @@
-name: Build OneOS APK
+name: Build OneGSI APK
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   packages: read
 
 env:
@@ -43,8 +43,17 @@ jobs:
         working-directory: app-android
         run: ./gradlew assembleFullDebug --stacktrace
 
-      - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: OneOS-full-debug
-          path: app-android/app/build/outputs/apk/full/debug/*.apk
+      - name: Rename APK
+        run: |
+          APK=$(find app-android/app/build/outputs/apk/full/debug -name "*.apk" | head -n 1)
+          cp "$APK" OneGSI-full-debug.apk
+
+      - name: Publish Pre-release APK
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="prerelease-${{ github.run_number }}"
+          gh release create "$TAG" OneGSI-full-debug.apk \
+            --prerelease \
+            --title "OneGSI (Build #${{ github.run_number }})" \
+            --notes "Otomatik derleme: ${{ github.sha }}"
