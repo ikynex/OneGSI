@@ -398,7 +398,14 @@ class StatusHomeFragment : Fragment(R.layout.home_content) {
         }
         val (rawTitle, line) = heroText(s)
         val title = if (isCustom) customName!! else rawTitle
-        root.findViewById<TextView>(R.id.home_hero_title).text = title
+        root.findViewById<TextView>(R.id.home_hero_title).apply {
+            text = title
+            if (isCustom) {
+                textSize = 20f
+                maxLines = 2
+                ellipsize = android.text.TextUtils.TruncateAt.MIDDLE
+            }
+        }
         root.findViewById<TextView>(R.id.home_hero_line).apply {
             text = line
             visibility = if (line.isNullOrEmpty()) View.GONE else View.VISIBLE
@@ -954,7 +961,14 @@ class StatusHomeFragment : Fragment(R.layout.home_content) {
         } else {
             primary.visibility = View.VISIBLE
             val again = s.kind == HomeState.Kind.WELCOME_BACK && s.last?.dryRun == false
-            primary.text = if (again) getString(R.string.home_switch_again) else s.primaryLabel ?: Plain.defaultLabel(action)
+            val customSys = activity?.intent?.getStringExtra("system_name")?.takeIf { it.isNotBlank() }
+            primary.text = when {
+                again -> getString(R.string.home_switch_again)
+                customSys != null && s.kind == HomeState.Kind.NOTHING_SET_UP ->
+                    if (customSys.length <= 24) getString(R.string.prepare_run_title_system, customSys)
+                    else getString(R.string.confirm_setup_go)
+                else -> s.primaryLabel ?: Plain.defaultLabel(action)
+            }
             // Off while a check or a job runs, and always on the kept Home (HomeState).
             primary.isEnabled = s.primaryEnabled
             primary.setOnClickListener { FixActions.run(activity, action, s.image) }

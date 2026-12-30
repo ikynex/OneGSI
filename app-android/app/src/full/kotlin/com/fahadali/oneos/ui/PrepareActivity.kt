@@ -231,7 +231,7 @@ class PrepareFragment : CardsFragment() {
             val needs = if (image != null) Units.bytes(SpaceRule.toStage(image, set)) else getString(R.string.prepare_needs_unknown)
             CardRows.row(
                 run, OuiIcons.drawable.ic_oui_download,
-                if (image != null) getString(R.string.prepare_run_title_system, image.name) else getString(R.string.prepare_run_title),
+                if (image != null) getString(R.string.prepare_run_title_system, activity?.intent?.getStringExtra("system_name")?.takeIf { it.isNotBlank() } ?: image.name) else getString(R.string.prepare_run_title),
                 when {
                     job.busy -> getString(R.string.prepare_running)
                     r == null -> getString(R.string.prepare_run_check_first)
@@ -377,7 +377,7 @@ class PrepareFragment : CardsFragment() {
         }
         val stepsHere = team
         AlertDialog.Builder(requireContext())
-            .setTitle(if (image != null) getString(R.string.confirm_setup_title, image.name) else getString(R.string.prepare_dialog_title))
+            .setTitle(if (image != null) getString(R.string.confirm_setup_title, activity?.intent?.getStringExtra("system_name")?.takeIf { it.isNotBlank() } ?: image.name) else getString(R.string.prepare_dialog_title))
             .setMessage(what)
             .setPositiveButton(R.string.confirm_setup_go) { _, _ ->
                 val a = activity ?: return@setPositiveButton

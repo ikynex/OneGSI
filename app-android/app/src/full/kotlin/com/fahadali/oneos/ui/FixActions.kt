@@ -184,7 +184,7 @@ internal object FixActions {
             }
         }
         AlertDialog.Builder(a)
-            .setTitle(a.getString(R.string.confirm_setup_title, image.name))
+            .setTitle(a.getString(R.string.confirm_setup_title, (a as? android.app.Activity)?.intent?.getStringExtra("system_name")?.takeIf { it.isNotBlank() } ?: image.name))
             .setMessage(msg)
             .setPositiveButton(R.string.confirm_setup_go) { _, _ -> startSetup(a, PrepareJob.Plan.AUTO) }
             .setNegativeButton(android.R.string.cancel, null)
