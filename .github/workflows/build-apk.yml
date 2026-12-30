@@ -39,31 +39,45 @@ jobs:
       - name: Build and stage Guest Manager APK (debug)
         run: ./scripts/build-guest-manager.sh --debug
 
-      - name: Build Full Debug & Release APKs
+      - name: Build Full Debug APK
         working-directory: app-android
-        run: ./gradlew assembleFullDebug assembleFullRelease --stacktrace
+        run: ./gradlew assembleFullDebug --stacktrace
 
-      - name: Prepare and Sign APKs
+      - name: Save Debug APK
         run: |
           DEBUG_APK=$(find app-android/app/build/outputs/apk/full/debug -name "*.apk" | head -n 1)
           cp "$DEBUG_APK" OneGSI-full-debug.apk
 
+      - name: Configure release signing keystore
+        run: |
+          mkdir -p "$HOME/.oneos-release"
+          keytool -genkeypair -v \
+            -keystore "$HOME/.oneos-release/release.jks" \
+            -storepass android \
+            -alias onegsi \
+            -keypass android \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -dname "CN=OneGSI, O=ikynex, C=TR"
+          cat <<PROPS > "$HOME/.oneos-release/keystore.properties"
+          storeFile=$HOME/.oneos-release/release.jks
+          storePassword=android
+          keyAlias=onegsi
+          keyPassword=android
+          PROPS
+
+      - name: Build and stage Guest Manager APK (release)
+        run: ./scripts/build-guest-manager.sh release
+
+      - name: Build Full Release APK
+        working-directory: app-android
+        run: ./gradlew assembleFullRelease --stacktrace
+
+      - name: Save Release APK
+        run: |
           REL_APK=$(find app-android/app/build/outputs/apk/full/release -name "*.apk" | head -n 1)
-          if echo "$REL_APK" | grep -q "unsigned"; then
-            BT="$ANDROID_HOME/build-tools/37.0.0"
-            KS="$HOME/.android/debug.keystore"
-            "$BT/zipalign" -f -p 4 "$REL_APK" OneGSI-full-release-aligned.apk
-            "$BT/apksigner" sign \
-              --ks "$KS" \
-              --ks-key-alias androiddebugkey \
-              --ks-pass pass:android \
-              --key-pass pass:android \
-              --out OneGSI-full-release.apk \
-              OneGSI-full-release-aligned.apk
-            rm -f OneGSI-full-release-aligned.apk
-          else
-            cp "$REL_APK" OneGSI-full-release.apk
-          fi
+          cp "$REL_APK" OneGSI-full-release.apk
 
       - name: Publish Latest Release APKs
         env:
