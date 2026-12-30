@@ -39,26 +39,45 @@ jobs:
       - name: Build and stage Guest Manager APK (debug)
         run: ./scripts/build-guest-manager.sh --debug
 
-      - name: Build Full Debug APK
+      - name: Build Full Debug & Release APKs
         working-directory: app-android
-        run: ./gradlew assembleFullDebug --stacktrace
+        run: ./gradlew assembleFullDebug assembleFullRelease --stacktrace
 
-      - name: Rename APK
+      - name: Prepare and Sign APKs
         run: |
-          APK=$(find app-android/app/build/outputs/apk/full/debug -name "*.apk" | head -n 1)
-          cp "$APK" OneGSI-full-debug.apk
+          DEBUG_APK=$(find app-android/app/build/outputs/apk/full/debug -name "*.apk" | head -n 1)
+          cp "$DEBUG_APK" OneGSI-full-debug.apk
 
-      - name: Publish Pre-release APK
+          REL_APK=$(find app-android/app/build/outputs/apk/full/release -name "*.apk" | head -n 1)
+          if echo "$REL_APK" | grep -q "unsigned"; then
+            BT="$ANDROID_HOME/build-tools/37.0.0"
+            KS="$HOME/.android/debug.keystore"
+            "$BT/zipalign" -f -p 4 "$REL_APK" OneGSI-full-release-aligned.apk
+            "$BT/apksigner" sign \
+              --ks "$KS" \
+              --ks-key-alias androiddebugkey \
+              --ks-pass pass:android \
+              --key-pass pass:android \
+              --out OneGSI-full-release.apk \
+              OneGSI-full-release-aligned.apk
+            rm -f OneGSI-full-release-aligned.apk
+          else
+            cp "$REL_APK" OneGSI-full-release.apk
+          fi
+
+      - name: Publish Latest Release APKs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="rolling"
+          TITLE="OneGSI (Latest)"
+          NOTES="Latest build: Build ${{ github.run_number }} (${{ github.sha }})"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" OneGSI-full-debug.apk --clobber
-            gh release edit "$TAG" --title "OneGSI (Son Sürüm)" --notes "Son derleme: #${{ github.run_number }} (${{ github.sha }})" --latest
+            gh release upload "$TAG" OneGSI-full-debug.apk OneGSI-full-release.apk --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" --latest
           else
-            gh release create "$TAG" OneGSI-full-debug.apk \
-              --title "OneGSI (Son Sürüm)" \
-              --notes "Son derleme: #${{ github.run_number }} (${{ github.sha }})" \
+            gh release create "$TAG" OneGSI-full-debug.apk OneGSI-full-release.apk \
+              --title "$TITLE" \
+              --notes "$NOTES" \
               --latest
           fi
